@@ -1,0 +1,31 @@
+{
+  "nombre": "Ermita Santa Catalina Mundaka - A1 mini",
+  "estado": "terminado y validado digitalmente",
+  "escala": "1:120 aproximadamente",
+  "dimensiones_mm": [
+    130.0,
+    166.0,
+    131.6000061
+  ],
+  "pieza_unica": true,
+  "laminado_e_impresion_fisica": "no ejecutados",
+  "web_version": "ddef0c5",
+  "archivos": {
+    "Ermita Santa Catalina Mundaka - A1 mini.glb": {
+      "bytes": 1075312,
+      "sha256": "15de7b1c6d97d9b48b4951d00a0db403be523828ef49d9dbbb7eba266220abe7"
+    },
+    "Ermita Santa Catalina Mundaka - A1 mini.3mf": {
+      "bytes": 226808,
+      "sha256": "d33bc60272b6a67e6774838862c406d7448600ecf668c60a2313356c1e3bcc7b"
+    },
+    "Ermita Santa Catalina Mundaka - A1 mini.stl": {
+      "bytes": 1073184,
+      "sha256": "37e9dc41b1fd4bad9adcb0239a88c3a87eb82e61b0b304b58c995b6c82febfc8"
+    },
+    "Ermita Santa Catalina Mundaka - fuente.blend": {
+      "bytes": 561765,
+      "sha256": "ed4fbbf5115416b432f3a300da4fc90bdd942a54d195241a4806695403592799"
+    }
+  }
+}

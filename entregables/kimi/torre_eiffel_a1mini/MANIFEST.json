@@ -1,0 +1,31 @@
+{
+  "nombre": "Torre Eiffel - A1 mini",
+  "estado": "terminado y validado digitalmente",
+  "escala": "1:1875 aproximadamente",
+  "dimensiones_mm": [
+    66.7326355,
+    66.7326355,
+    176.0
+  ],
+  "pieza_unica": true,
+  "laminado_e_impresion_fisica": "no ejecutados",
+  "web_version": "364f2fe",
+  "archivos": {
+    "Torre Eiffel - A1 mini.glb": {
+      "bytes": 3880284,
+      "sha256": "9794ba8ce9f5c37f25df0988662a12de4a6507340bd0c89a21b8fbdb903e3264"
+    },
+    "Torre Eiffel - A1 mini.3mf": {
+      "bytes": 2622413,
+      "sha256": "b0534d4b74001e1a2fff437237c810eb13d62a0002d560761b4dd6561022283d"
+    },
+    "Torre Eiffel - A1 mini.stl": {
+      "bytes": 8289984,
+      "sha256": "1c9272444b5736c12b49bd96341d52e422cf3d1d4ad0fcecda67328d4d76b8ae"
+    },
+    "Torre Eiffel - fuente.blend": {
+      "bytes": 3952674,
+      "sha256": "091afffd138c5a5f8a9b312ecedf870e5e57da87cc78b22d24c341e8cd675364"
+    }
+  }
+}

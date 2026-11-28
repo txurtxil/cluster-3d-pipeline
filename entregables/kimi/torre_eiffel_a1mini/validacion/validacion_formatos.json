@@ -1,0 +1,64 @@
+{
+  "stl": {
+    "bytes": 8289984,
+    "triangles": 165798,
+    "vertices": 78705,
+    "dimensions_mm": [
+      66.73263549804688,
+      66.73263549804688,
+      176.0
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "components": 1,
+    "volume_mm3": 4587.618582251284,
+    "finite": true,
+    "z_min": 0.0
+  },
+  "3mf": {
+    "bytes": 2622413,
+    "zip_ok": true,
+    "entries": [
+      "3D/3dmodel.model",
+      "_rels/.rels",
+      "[Content_Types].xml"
+    ],
+    "unit": "millimeter",
+    "objects": 1,
+    "build_items": 1,
+    "vertices": 78705,
+    "triangles": 165798,
+    "content_types_ok": true,
+    "relationships_ok": true,
+    "reopen_dimensions_mm": [
+      66.73263549804688,
+      66.73263549804688,
+      176.0
+    ],
+    "reopen_watertight": true,
+    "reopen_components": 1,
+    "reopen_volume_mm3": 4587.618582251284
+  },
+  "glb": {
+    "bytes": 3880284,
+    "scenes": 1,
+    "nodes": 1,
+    "meshes": 1,
+    "mesh_names": [
+      "Torre_Eiffel_malla_completa"
+    ],
+    "primitives_per_mesh": [
+      1
+    ],
+    "materials": 1,
+    "external_resources": [],
+    "up_axis": "y",
+    "dimensions_m_y_up": [
+      0.06673263758420944,
+      0.17600001394748688,
+      0.06673263758420944
+    ],
+    "triangles": 165798,
+    "finite": true
+  }
+}

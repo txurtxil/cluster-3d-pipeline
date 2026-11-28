@@ -1,0 +1,69 @@
+{
+  "stl": {
+    "bytes": 1073184,
+    "triangles": 21462,
+    "vertices": 10682,
+    "dimensions_mm": [
+      130.0,
+      166.0,
+      131.60000610351562
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "components": 1,
+    "volume_mm3": 988672.8161135245,
+    "finite": true,
+    "z_min": 0.0,
+    "degenerate_triangles": 0
+  },
+  "3mf": {
+    "bytes": 226808,
+    "zip_ok": true,
+    "entries": [
+      "3D/3dmodel.model",
+      "_rels/.rels",
+      "[Content_Types].xml"
+    ],
+    "unit": "millimeter",
+    "objects": 1,
+    "build_items": 1,
+    "vertices": 10682,
+    "triangles": 21462,
+    "content_types_ok": true,
+    "relationships_ok": true,
+    "reopen_dimensions_mm": [
+      130.0,
+      166.0,
+      131.60000610351562
+    ],
+    "reopen_watertight": true,
+    "reopen_components": 1,
+    "reopen_volume_mm3": 988672.8161135245
+  },
+  "glb": {
+    "bytes": 1075312,
+    "scenes": 1,
+    "nodes": 1,
+    "node_names": [
+      "Ermita_Santa_Catalina_Mundaka"
+    ],
+    "meshes": 1,
+    "mesh_names": [
+      "Ermita_Mundaka_malla_completa"
+    ],
+    "primitives_per_mesh": [
+      5
+    ],
+    "materials": 5,
+    "external_resources": [],
+    "up_axis": "y",
+    "dimensions_m_y_up": [
+      0.1300000101327896,
+      0.1316000074148178,
+      0.16600000858306885
+    ],
+    "triangles": 21462,
+    "finite": true,
+    "logical_part": "Una malla; las primitivas son materiales de la misma pieza"
+  }
+}

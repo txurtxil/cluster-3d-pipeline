@@ -1,0 +1,48 @@
+{
+  "modelo": "Ermita de Santa Catalina de Mundaka — A1 mini",
+  "referencias_y_fidelidad": {
+    "estado": "pass",
+    "evidencia": "Comparación visual final de ermita_general.png y ermita_trasera.png con fotografías 1 y 7; planta documentada 16,90 × 10,85 m; portada apuntada, óculos, contrafuertes, tres aguas, espadaña y anexos presentes.",
+    "resultado_esperado": "Silueta y disposición reconocibles a escala aproximada 1:120.",
+    "salvedades": "Alturas, capilla, escaleras y arco anexo estimados fotográficamente; detalles finos reforzados para FDM; entorno natural omitido."
+  },
+  "conexiones_esperadas": {
+    "estado": "pass",
+    "evidencia": "STL y 3MF reabiertos: un componente conexo; vistas general, frontal, posterior y detalle inspeccionadas sin partes flotantes ni uniones desprendidas.",
+    "resultado_esperado": "Edificio, base, escaleras, espadaña y anexos forman una única pieza."
+  },
+  "geometria": {
+    "estado": "pass",
+    "evidencia": "validacion_ermita.json: 130 × 166 × 131,600006 mm; malla cerrada; normales coherentes; 0 caras degeneradas; coordenadas finitas; z mínimo 0 mm.",
+    "resultado_esperado": "Sólido único, cerrado y dentro de 180 × 180 × 180 mm."
+  },
+  "ensamblaje_y_movimiento": {
+    "estado": "not_applicable",
+    "motivo": "Maqueta estática de una sola pieza; no hay trayectorias de ensamblaje, ajustes ni mecanismos móviles."
+  },
+  "integridad_exportacion": {
+    "estado": "pass",
+    "evidencia": "GLB reabierto: 1 escena, 1 nodo, 1 malla, 5 materiales, 21.462 triángulos, Y-up y sin recursos externos. 3MF reabierto: milímetros, 1 objeto, 1 build item, 21.462 triángulos, cierre y volumen coincidentes.",
+    "resultado_esperado": "Misma geometría completa en ambos formatos; colores solo en GLB; 3MF monocromo."
+  },
+  "visor": {
+    "estado": "pass",
+    "evidencia": "validacion_visor.json e imágenes de escritorio/móvil: cuatro vistas, rotación, descarga 3MF HTTP 200 de 226.808 bytes, sin errores de consola/HTTP ni desplazamiento horizontal; dimensiones cargadas 0,130000 × 0,131600 × 0,166000 m.",
+    "resultado_esperado": "El visor carga los archivos finales y todos los controles funcionan."
+  },
+  "laminado_e_impresion_fisica": {
+    "estado": "unverified",
+    "motivo": "No se ejecutaron Bambu Studio, otro laminador ni una impresión física; los voladizos pueden requerir soportes."
+  },
+  "entregas": {
+    "estado": "pass",
+    "evidencia": "GLB en color, 3MF monocromo completo y tarjeta web Ermita de Mundaka, versión ddef0c5; exactamente tres entradas.",
+    "resultado_esperado": "Orden GLB → 3MF → página web, sin STL ni HTML adicionales."
+  },
+  "sha256": {
+    "/mnt/agents/output/model/Ermita Santa Catalina Mundaka - A1 mini.glb": "15de7b1c6d97d9b48b4951d00a0db403be523828ef49d9dbbb7eba266220abe7",
+    "/mnt/agents/output/model/Ermita Santa Catalina Mundaka - A1 mini.3mf": "d33bc60272b6a67e6774838862c406d7448600ecf668c60a2313356c1e3bcc7b",
+    "/mnt/agents/output/app/public/models/model.glb": "15de7b1c6d97d9b48b4951d00a0db403be523828ef49d9dbbb7eba266220abe7",
+    "/mnt/agents/output/app/public/models/Ermita Santa Catalina Mundaka - A1 mini.3mf": "d33bc60272b6a67e6774838862c406d7448600ecf668c60a2313356c1e3bcc7b"
+  }
+}

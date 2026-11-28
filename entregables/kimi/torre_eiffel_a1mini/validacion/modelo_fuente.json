@@ -1,0 +1,42 @@
+{
+  "height_mm": 176.0,
+  "base_mm": [
+    66.73263549804688,
+    66.73263549804688
+  ],
+  "scale": "1:1875 aproximadamente",
+  "vertices": 78705,
+  "triangles": 165798,
+  "watertight": true,
+  "winding_consistent": true,
+  "components": 1,
+  "volume_mm3": 4587.618582251284,
+  "bounds_mm": [
+    [
+      -33.36631774902344,
+      -33.36631774902344,
+      0.0
+    ],
+    [
+      33.36631774902344,
+      33.36631774902344,
+      176.0
+    ]
+  ],
+  "units": "mm",
+  "primitive_count": 3380,
+  "levels_mm": {
+    "primera": 30.4,
+    "segunda": 61.86666666666667,
+    "tercera": 147.2
+  },
+  "references": [
+    "https://www.toureiffel.paris/en/the-monument/key-figures",
+    "https://www.ce.jhu.edu/perspectives/studies/Eiffel%20Tower%20Files/ET_Geometry.htm"
+  ],
+  "departures": [
+    "Detalle fino reforzado para FDM",
+    "Microinscripciones y remates submilimetricos omitidos",
+    "Pasarelas y pabellones simplificados a esta escala"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Ermita de Santa Catalina de Mundaka",
+  "units": "mm",
+  "scale": "1:120 aproximadamente",
+  "documented_plan_m": [
+    16.9,
+    10.85
+  ],
+  "dimensions_mm": [
+    130.0,
+    166.0,
+    131.60000610351562
+  ],
+  "triangles": 21462,
+  "vertices": 10682,
+  "watertight": true,
+  "winding_consistent": true,
+  "components": 1,
+  "volume_mm3": 988672.8161135245,
+  "primitive_count": 364,
+  "references": [
+    "https://www.urdaibai.org/es/etnografia/ermita-katalina.php",
+    "https://www.urdailife.com/santa-catalina-mundaka-urdaibai-euskadi/"
+  ],
+  "estimated_from_photos": [
+    "Alturas de muros, tejados y espadaña",
+    "Dimensiones de la capilla trasera, escaleras y arco anexo"
+  ],
+  "departures": [
+    "Maqueta maciza sin interior",
+    "Vanos de poca profundidad",
+    "Rejas, campana, tejas y cruz reforzadas para FDM",
+    "Mamposteria fina simplificada"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "console_errors": [],
+  "http_errors": [],
+  "views": {
+    "front": "true",
+    "rear": "true",
+    "detail": "true",
+    "general": "true"
+  },
+  "downloads": {
+    "status": 200,
+    "bytes": 226808
+  },
+  "performance": {
+    "resources": 2,
+    "transfer_bytes": 1228818,
+    "fps_90_frames": 11.244799280332584
+  },
+  "model": {
+    "meshes": 1,
+    "dimensions": [
+      0.1300000101327896,
+      0.1316000074148178,
+      0.16600000858306885
+    ]
+  },
+  "rotate_on": "true",
+  "rotate_off": "false",
+  "mobile": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 844,
+    "innerHeight": 844
+  },
+  "page_title": "Ermita de Santa Catalina — Mundaka"
+}

@@ -1,0 +1,22 @@
+{
+  "fecha_respaldo": "2026-11-29",
+  "destino": "txurtxil/cluster-3d-pipeline",
+  "rama": "master",
+  "proyectos": [
+    {
+      "directorio": "entregables/kimi/torre_eiffel_a1mini",
+      "nombre": "Torre Eiffel - A1 mini",
+      "web_version": "364f2fe"
+    },
+    {
+      "directorio": "entregables/kimi/ermita_santa_catalina_mundaka_a1mini",
+      "nombre": "Ermita Santa Catalina Mundaka - A1 mini",
+      "web_version": "ddef0c5"
+    }
+  ],
+  "excluidos": [
+    "Hospital de Cruces: modelado no terminado",
+    "Credenciales y archivos generales del workspace",
+    "node_modules, dist, copias blend1 y código web modificado fuera de estas maquetas"
+  ]
+}
