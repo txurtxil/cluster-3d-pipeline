@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132b31">
+  <meta name="description" content="Galeón San Bartolomé de 1589 a escala 1:72: visor 3D, despiece de 96 piezas, montaje guiado en 14 etapas y archivos para impresión en resina.">
+  <link rel="icon" type="image/png" href="./renders/estribor.png">
+  <title>Galeón San Bartolomé · montaje e impresión</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#inicio" aria-label="Volver al inicio">SAN BARTOLOMÉ <span>1589 / 1:72</span></a>
+    <nav aria-label="Secciones">
+      <a href="#visor">Visor</a><a href="#vistas">Vistas</a><a href="#archivos">Archivos</a><a href="#impresion">Impresión</a>
+    </nav>
+    <a class="header-download" href="./downloads/Galeon_San_Bartolome_1589_1-72.3mf" download>Descargar 3MF</a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="overline">Reconstrucción naval · planos y vistas de montaje</p>
+        <h1 id="page-title">Galeón San Bartolomé</h1>
+        <p class="lede">Una interpretación detallada del galeón de Felipe II, preparada a escala 1:72 para impresión en resina. Falsa quilla ranurada, trece cuadernas, forro con tracas y tres cintas geométricas, portas abiertas, artillería, galerías, arboladura, velamen aferrado y jarcia forman un conjunto de 96 piezas independientes.</p>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>Eslora del casco</dt><dd>504,9 mm</dd></div>
+        <div><dt>Con bauprés / altura</dt><dd>671,5 / 546,5 mm</dd></div>
+        <div><dt>Manga de referencia</dt><dd>159,6 mm</dd></div>
+      </dl>
+    </section>
+
+    <section id="visor" class="viewer-section" aria-label="Visor y montaje interactivo">
+      <div id="viewport" class="viewport">
+        <div id="poster" class="poster"><img src="./renders/estribor.png" alt="Vista coloreada del galeón San Bartolomé completamente montado"></div>
+        <div id="status" class="status" role="status">Cargando las 96 piezas del galeón…</div>
+        <div class="viewport-top"><span class="live-dot"></span>Arrastra para girar · rueda o pellizca para ampliar</div>
+        <div id="part-badge" class="part-badge">Vista montada · pulsa una pieza para identificarla</div>
+      </div>
+      <aside class="panel" aria-label="Controles del modelo">
+        <div class="panel-heading"><p class="overline">Modelo coloreado</p><h2>Explora el galeón</h2></div>
+        <div class="segmented" role="group" aria-label="Estado del conjunto">
+          <button id="assembled" class="active" type="button">Montado</button>
+          <button id="exploded" type="button">Despiezado</button>
+        </div>
+        <div class="view-buttons" role="group" aria-label="Puntos de vista">
+          <button data-view="general" type="button">Estribor</button>
+          <button data-view="stern" type="button">Popa</button>
+          <button data-view="top" type="button">Cubierta</button>
+          <button data-view="structure" type="button">Estructura</button>
+          <button id="reset-view" type="button">Reencuadrar</button>
+        </div>
+
+        <div class="part-finder">
+          <label for="part-search">Localizar una pieza</label>
+          <input id="part-search" type="search" placeholder="Cuaderna, ancla, cañón…" autocomplete="off">
+          <select id="part-results" aria-label="Resultados de piezas" size="3"></select>
+        </div>
+
+        <div class="section-heading"><h2>Montaje guiado</h2><span id="step-count">Conjunto completo</span></div>
+        <ol id="steps" class="steps"></ol>
+        <div class="step-actions">
+          <button id="previous" type="button">← Anterior</button>
+          <button id="play-step" type="button">Reproducir etapa</button>
+          <button id="next" type="button">Siguiente →</button>
+        </div>
+        <p id="step-description" class="step-description" aria-live="polite">Elige una de las 14 etapas para ver sus piezas recorrer la trayectoria de montaje. El resto del modelo permanece montado como referencia.</p>
+      </aside>
+    </section>
+
+    <section id="vistas" class="content-section">
+      <div class="section-title"><p class="deliverable">Revisión visual</p><h2>Del conjunto a los encajes</h2><p>Todas las imágenes proceden del modelo final. Amplía cada vista para revisar la silueta, la estructura y los detalles prioritarios antes de imprimir.</p></div>
+      <div class="render-grid">
+        <figure><a href="./renders/estribor.png" target="_blank" rel="noopener" aria-label="Ampliar vista de estribor"><img src="./renders/estribor.png" alt="Vista de estribor con casco, cañones, velas y jarcia" loading="lazy"></a><figcaption><b>01</b> Estribor y arboladura</figcaption></figure>
+        <figure><a href="./renders/popa.png" target="_blank" rel="noopener" aria-label="Ampliar vista de popa"><img src="./renders/popa.png" alt="Vista del espejo de popa, galerías y faroles" loading="lazy"></a><figcaption><b>02</b> Espejo y galerías de popa</figcaption></figure>
+        <figure><a href="./renders/cubierta.png" target="_blank" rel="noopener" aria-label="Ampliar vista de cubierta"><img src="./renders/cubierta.png" alt="Vista elevada de cubierta, palos, vergas y bote" loading="lazy"></a><figcaption><b>03</b> Cubierta y velamen</figcaption></figure>
+        <figure><a href="./renders/forro.png" target="_blank" rel="noopener" aria-label="Ampliar perfil del forro"><img src="./renders/forro.png" alt="Perfil lateral del forro con tres cintas, tracas y portas" loading="lazy"></a><figcaption><b>04</b> Forro y arrufo de estribor</figcaption></figure>
+        <figure><a href="./renders/tracas.png" target="_blank" rel="noopener" aria-label="Ampliar tracas y cintas"><img src="./renders/tracas.png" alt="Detalle de las juntas geométricas, cintas oscuras y portas abiertas" loading="lazy"></a><figcaption><b>05</b> Tracas, cintas y portas</figcaption></figure>
+        <figure><a href="./renders/estructura.png" target="_blank" rel="noopener" aria-label="Ampliar estructura completa"><img src="./renders/estructura.png" alt="Falsa quilla y trece cuadernas abiertas montadas" loading="lazy"></a><figcaption><b>06</b> Falsa quilla y cuadernas C1–C13</figcaption></figure>
+        <figure><a href="./renders/encajes.png" target="_blank" rel="noopener" aria-label="Ampliar detalle de encajes"><img src="./renders/encajes.png" alt="Detalle de ranuras a media madera y cuaderna maestra" loading="lazy"></a><figcaption><b>07</b> Ranuras al 50 % y estaciones</figcaption></figure>
+        <figure><a href="./renders/ancla.png" target="_blank" rel="noopener" aria-label="Ampliar ancla y trincas"><img src="./renders/ancla.png" alt="Ancla de estribor con cepo, argolla y trincas" loading="lazy"></a><figcaption><b>08</b> Ancla, cepo y trincas</figcaption></figure>
+        <figure><a href="./renders/espejo-detalle.png" target="_blank" rel="noopener" aria-label="Ampliar espejo y galería"><img src="./renders/espejo-detalle.png" alt="Espejo con escudo, fanales, balaustrada y guardatimones" loading="lazy"></a><figcaption><b>09</b> Espejo, escudo y guardatimones</figcaption></figure>
+        <figure><a href="./renders/tajamar.png" target="_blank" rel="noopener" aria-label="Ampliar tajamar y bauprés"><img src="./renders/tajamar.png" alt="Tajamar curvo, beque y bauprés con cebadera" loading="lazy"></a><figcaption><b>10</b> Tajamar, beque y bauprés</figcaption></figure>
+        <figure><a href="./renders/bote.png" target="_blank" rel="noopener" aria-label="Ampliar bote y cunas"><img src="./renders/bote.png" alt="Bote auxiliar apoyado en cunas sobre el arrufo" loading="lazy"></a><figcaption><b>11</b> Bote y cunas sobre el arrufo</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="archivos" class="content-section files-section">
+      <div class="section-title"><p class="deliverable">Fabricación</p><h2>Archivos del conjunto completo</h2><p>El GLB conserva los materiales para inspección visual. El 3MF es un modelo blanco en milímetros para llevar al laminador. Ambos contienen las 96 piezas montadas y sin distribución en placas.</p></div>
+      <div class="download-list">
+        <a href="./downloads/Galeon_San_Bartolome_1589_1-72.3mf" download><strong>Conjunto 3MF · escala 1:72</strong><span>96 objetos nombrados · monocromo · posiciones de montaje · 5,7 MiB</span><b>Descargar 3MF</b></a>
+        <a href="./downloads/Galeon_San_Bartolome_1589_STL.zip" download><strong>STL individuales</strong><span>96 piezas en mm, centradas y apoyadas en Z=0 · índice incluido · 6,5 MiB</span><b>Descargar ZIP</b></a>
+        <a href="./downloads/Galeon_San_Bartolome_1589.glb" download><strong>Vista 3D coloreada</strong><span>GLB autocontenido · 96 nodos · 10 texturas PBR · 28,1 MiB</span><b>Descargar GLB</b></a>
+      </div>
+      <p class="file-note">En el laminador, separa el 3MF en objetos, orienta cada pieza y distribúyela en las placas. No se incluye G-code: depende de tu impresora, resina y perfil.</p>
+    </section>
+
+    <section id="impresion" class="content-section print-section">
+      <div class="section-title"><p class="deliverable">Resina · ejecución cuidadosa</p><h2>Preparación y montaje</h2><p>Los valores son una guía de partida, no un perfil validado para una máquina concreta. Calibra exposición y soportes con la resina que vayas a utilizar.</p></div>
+      <div class="print-layout">
+        <div class="table-wrap"><table>
+          <thead><tr><th>Parámetro</th><th>Recomendación</th></tr></thead>
+          <tbody>
+            <tr><td>Capa inicial</td><td>0,03–0,05 mm; valida el detalle fino con una prueba</td></tr>
+            <tr><td>Ranuras C1–C13</td><td>4,25 mm para piezas de 4 mm; 0,25 mm de holgura total</td></tr>
+            <tr><td>Espigas y alojamientos</td><td>0,25 mm diametral donde se especifica; presenta siempre en seco</td></tr>
+            <tr><td>Pasadores de crujía</td><td>Pasadores de 2,1 mm en taladros de 3,0 mm</td></tr>
+            <tr><td>Jarcia / banderas</td><td>0,48 mm de diámetro / espesor: manipulación delicada</td></tr>
+            <tr><td>Balaustres</td><td>1,44 mm de diámetro; soportes finos y retirada pausada</td></tr>
+            <tr><td>Postprocesado</td><td>Lavar, secar y curar según la ficha de la resina</td></tr>
+            <tr><td>Prueba previa</td><td>Un tramo de falsa quilla con C7, un pasador y una muestra de jarcia</td></tr>
+          </tbody>
+        </table></div>
+        <ol class="orientation-list">
+          <li><strong>Estructura</strong>Imprime la falsa quilla sin deformar sus ranuras. Comprueba el espesor de 4 mm y la entrada de cada cuaderna antes de imprimir las trece.</li>
+          <li><strong>Casco y cubiertas</strong>Orienta para proteger tablazón, portas y superficies visibles. Evita marcas de apoyo en el forro exterior.</li>
+          <li><strong>Palos, vergas y cañones</strong>Imprime por separado, con apoyos que no deformen ejes, bocas de fuego ni espigones.</li>
+          <li><strong>Jarcia y ornamentos</strong>Usa soportes ligeros y numerosos. Retíralos antes del curado final si la resina lo permite.</li>
+          <li><strong>Antes de encolar</strong>Presenta en seco la falsa quilla, C1–C13 y los seis pasadores; después comprueba el asiento del casco y de cada etapa.</li>
+        </ol>
+      </div>
+      <div class="assembly-notes">
+        <div><h3>Secuencia</h3><p>Falsa quilla → cuadernas → pasadores → casco → cubiertas → barandillas → espejo y timón → equipo → arboladura → bauprés → estays → artillería y anclas → coronamiento → peana.</p></div>
+        <div><h3>Uniones</h3><p>La falsa quilla y las cuadernas comparten un encaje de 12 mm: 6 mm de ranura en cada pieza. Las juntas longitudinales del casco se alinean y encolan; las cubiertas bajan antes que las barandillas.</p></div>
+        <div><h3>Estays</h3><p>Su colocación es manual y flexible: asienta los cabos sobre el bauprés sin forzarlos. Los otros 94 recorridos rígidos se comprobaron en cinco posiciones; no fuerces una pieza si la resina o los soportes han alterado el ajuste.</p></div>
+      </div>
+    </section>
+
+    <section class="content-section verification">
+      <div><p class="deliverable">Control geométrico</p><h2>Comprobado en archivos, pendiente en física</h2></div>
+      <div class="verification-copy">
+        <p>Se reabrieron los 96 STL: todos son estancos, de volumen positivo, tienen vértices finitos y conservan sus dimensiones. El 3MF conserva 96 geometrías en milímetros; el GLB, 96 nodos con materiales incrustados y escala en metros. Se aprobaron 94 recorridos rígidos y se midió el volumen de intersección de los 81 pares con contacto superficial final para revisar encajes, apoyos y conexiones previstas.</p>
+        <p><strong>Límite:</strong> no se ha ejecutado un laminador ni una impresión física. La exposición, adherencia, resistencia de la jarcia, deformación del curado y ajuste real requieren una prueba con tu resina. La fidelidad sigue los planos y vistas suministrados; los detalles no acotados son una reconstrucción coherente, no una certificación arqueológica.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">Galeón San Bartolomé · 1589 · escala 1:72 · 96 piezas · geometría para impresión en resina</footer>
+  <script type="module" src="./src/scene.js"></script>
+</body>
+</html>

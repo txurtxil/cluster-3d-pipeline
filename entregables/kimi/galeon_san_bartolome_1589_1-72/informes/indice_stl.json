@@ -1,0 +1,1058 @@
+[
+  {
+    "part": "Casco 1 · babor",
+    "file": "001_Casco_1_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      167.43000030517578,
+      71.69999694824219,
+      141.61526411771774
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Balaustrada 1 · babor",
+    "file": "002_Balaustrada_1_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      165.39359772100093,
+      37.48815811246644,
+      41.33676577042033
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Pasador de crujía 1.-42",
+    "file": "003_Pasador_de_crujia_1_42.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      2.1000000000000227,
+      10.9,
+      2.0473486155818295
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Pasador de crujía 1.+42",
+    "file": "004_Pasador_de_crujia_1_42.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      2.0999999999999943,
+      10.9,
+      2.0473486155818303
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Casco 1 · estribor",
+    "file": "005_Casco_1_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      167.43000030517578,
+      71.69999694824219,
+      141.61526411771774
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Balaustrada 1 · estribor",
+    "file": "006_Balaustrada_1_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      165.39359772100093,
+      37.48815811246644,
+      41.33676577042033
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Casco 2 · babor",
+    "file": "007_Casco_2_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      169.97999572753906,
+      79.17753656561857,
+      111.80710422992706
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Balaustrada 2 · babor",
+    "file": "008_Balaustrada_2_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      170.02644853806237,
+      8.967154591379462,
+      29.799999999999997
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Pasador de crujía 2.-42",
+    "file": "009_Pasador_de_crujia_2_42.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      2.0999999999999943,
+      10.9,
+      2.0473486155818303
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Pasador de crujía 2.+42",
+    "file": "010_Pasador_de_crujia_2_42.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      2.0999999999999943,
+      10.9,
+      2.0473486155818303
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Casco 2 · estribor",
+    "file": "011_Casco_2_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      169.97999572753906,
+      79.17753656561857,
+      111.80710422992706
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Balaustrada 2 · estribor",
+    "file": "012_Balaustrada_2_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      170.02644853806237,
+      8.967154591379462,
+      29.799999999999997
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Casco 3 · babor",
+    "file": "013_Casco_3_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      202.93048095703125,
+      73.88505554199219,
+      107.68119740486145
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Balaustrada 3 · babor",
+    "file": "014_Balaustrada_3_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      166.44813160185618,
+      60.71657647080798,
+      21.63397135330011
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Pasador de crujía 3.-42",
+    "file": "015_Pasador_de_crujia_3_42.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      2.0999999999999943,
+      10.9,
+      2.0473486155818303
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Pasador de crujía 3.+42",
+    "file": "016_Pasador_de_crujia_3_42.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      2.1000000000000227,
+      10.9,
+      2.0473486155818295
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Casco 3 · estribor",
+    "file": "017_Casco_3_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      202.93048095703125,
+      73.88505554199219,
+      107.68107181787491
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Balaustrada 3 · estribor",
+    "file": "018_Balaustrada_3_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      166.44813160185618,
+      60.71657647080798,
+      21.63397135330011
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cubierta 1 · babor",
+    "file": "019_Cubierta_1_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      164.25,
+      64.5444107055664,
+      33.16235632872923
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cubierta 1 · estribor",
+    "file": "020_Cubierta_1_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      164.25,
+      64.5444107055664,
+      33.16235632872923
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cubierta 2 · babor",
+    "file": "021_Cubierta_2_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      170.0,
+      73.04548645019531,
+      21.481284862606003
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cubierta 2 · estribor",
+    "file": "022_Cubierta_2_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      170.0,
+      73.04548645019531,
+      21.481284862606003
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cubierta 3 · babor",
+    "file": "023_Cubierta_3_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      164.25,
+      67.3790054321289,
+      15.077522277832031
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cubierta 3 · estribor",
+    "file": "024_Cubierta_3_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      164.25,
+      67.3790054321289,
+      15.077522277832031
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Falsa quilla · 4 mm",
+    "file": "025_Falsa_quilla_4_mm.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      504.8999938964844,
+      4.0,
+      38.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C01",
+    "file": "026_Cuaderna_C01.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      69.89948272705078,
+      122.69886684417725
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C02",
+    "file": "027_Cuaderna_C02.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      107.49655151367188,
+      119.56840568780899
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C03",
+    "file": "028_Cuaderna_C03.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      107.49658966064453,
+      119.5999984741211
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C04",
+    "file": "029_Cuaderna_C04.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      136.69027709960938,
+      103.4000015258789
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C05",
+    "file": "030_Cuaderna_C05.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      136.69027709960938,
+      103.4000015258789
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C06",
+    "file": "031_Cuaderna_C06.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      152.87608337402344,
+      86.30000305175781
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C07",
+    "file": "032_Cuaderna_C07.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      152.87608337402344,
+      86.30000305175781
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C08",
+    "file": "033_Cuaderna_C08.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      145.27378845214844,
+      85.0999984741211
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C09",
+    "file": "034_Cuaderna_C09.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      145.27378845214844,
+      85.0999984741211
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C10",
+    "file": "035_Cuaderna_C10.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      123.8997573852539,
+      93.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C11",
+    "file": "036_Cuaderna_C11.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      123.8997573852539,
+      93.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C12",
+    "file": "037_Cuaderna_C12.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      73.29949951171875,
+      96.66840416193008
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cuaderna C13",
+    "file": "038_Cuaderna_C13.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      73.29352569580078,
+      88.09886074066162
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Enjaretado de proa",
+    "file": "039_Enjaretado_de_proa.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      35.0,
+      27.0,
+      3.0999999999999943
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Enjaretado de popa",
+    "file": "040_Enjaretado_de_popa.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      29.0,
+      23.0,
+      3.0999999999999943
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Enjaretado del castillo",
+    "file": "041_Enjaretado_del_castillo.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      25.0,
+      19.0,
+      3.0999999999999943
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cabrestante principal",
+    "file": "042_Cabrestante_principal.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      30.0,
+      30.0,
+      18.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Bote auxiliar",
+    "file": "043_Bote_auxiliar.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      55.91955853180004,
+      24.74884526490406,
+      25.32647769135282
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Escalera del alcázar",
+    "file": "044_Escalera_del_alcazar.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      25.858528715950214,
+      12.5,
+      19.977787797872693
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Escalera del castillo",
+    "file": "045_Escalera_del_castillo.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      22.41542508048923,
+      11.5,
+      8.061438587889143
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Bitas y bombas -102",
+    "file": "046_Bitas_y_bombas_102.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      33.0,
+      18.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Bitas y bombas +115",
+    "file": "047_Bitas_y_bombas_115.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      4.0,
+      33.0,
+      18.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Mesa de guarnición -155",
+    "file": "048_Mesa_de_guarnicion_155.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      20.0,
+      90.46012694900512,
+      7.5
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Mesa de guarnición +0",
+    "file": "049_Mesa_de_guarnicion_0.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      20.0,
+      133.92493973344335,
+      7.5
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Mesa de guarnición +145",
+    "file": "050_Mesa_de_guarnicion_145.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      20.0,
+      106.75555028907222,
+      7.5
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 01",
+    "file": "051_Canon_01.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 02",
+    "file": "052_Canon_02.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 03",
+    "file": "053_Canon_03.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 04",
+    "file": "054_Canon_04.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 05",
+    "file": "055_Canon_05.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 06",
+    "file": "056_Canon_06.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 07",
+    "file": "057_Canon_07.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 08",
+    "file": "058_Canon_08.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 09",
+    "file": "059_Canon_09.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 10",
+    "file": "060_Canon_10.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      18.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 11",
+    "file": "061_Canon_11.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      18.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 12",
+    "file": "062_Canon_12.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      18.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 13",
+    "file": "063_Canon_13.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      18.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 14",
+    "file": "064_Canon_14.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 15",
+    "file": "065_Canon_15.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 16",
+    "file": "066_Canon_16.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 17",
+    "file": "067_Canon_17.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 18",
+    "file": "068_Canon_18.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 19",
+    "file": "069_Canon_19.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 20",
+    "file": "070_Canon_20.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 21",
+    "file": "071_Canon_21.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 22",
+    "file": "072_Canon_22.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      20.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 23",
+    "file": "073_Canon_23.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      18.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 24",
+    "file": "074_Canon_24.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      18.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 25",
+    "file": "075_Canon_25.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      18.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 26",
+    "file": "076_Canon_26.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      10.0,
+      18.92,
+      7.018855893675024
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Ancla de babor",
+    "file": "077_Ancla_de_babor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      52.25131303298488,
+      27.0,
+      61.27
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Ancla de estribor",
+    "file": "078_Ancla_de_estribor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      52.238512722632066,
+      27.0,
+      61.27
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Espejo de popa y escudo real",
+    "file": "079_Espejo_de_popa_y_escudo_real.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      15.650003051757835,
+      104.0,
+      89.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Cañón 27 · caza de popa",
+    "file": "080_Canon_27_caza_de_popa.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      24.899999999999977,
+      8.0,
+      7.969615506024411
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Timón y guardatimones",
+    "file": "081_Timon_y_guardatimones.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      5.0,
+      29.0,
+      82.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Farol de popa 1",
+    "file": "082_Farol_de_popa_1.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      11.200000000000017,
+      10.099999999999994,
+      31.80000000000001
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Farol de popa 2",
+    "file": "083_Farol_de_popa_2.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      11.200000000000017,
+      10.1,
+      36.80000000000001
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Farol de popa 3",
+    "file": "084_Farol_de_popa_3.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      11.200000000000017,
+      10.099999999999994,
+      31.80000000000001
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Palo mayor · tramo inferior",
+    "file": "085_Palo_mayor_tramo_inferior.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      31.7,
+      154.0,
+      224.5
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Palo mayor · tramo superior",
+    "file": "086_Palo_mayor_tramo_superior.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      23.5,
+      133.70436259684934,
+      410.4011094287546
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Trinquete · tramo inferior",
+    "file": "087_Trinquete_tramo_inferior.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      31.69999999999999,
+      128.0,
+      189.8000030517578
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Trinquete · tramo superior",
+    "file": "088_Trinquete_tramo_superior.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      23.5,
+      106.53497315247822,
+      336.70110942875453
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Mesana · tramo inferior",
+    "file": "089_Mesana_tramo_inferior.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      151.48129965004384,
+      108.421503434342,
+      256.65498494071295
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Bauprés y cebadera",
+    "file": "090_Baupres_y_cebadera.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      208.04631679277207,
+      72.0,
+      85.31348615516566
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Estays principales",
+    "file": "091_Estays_principales.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      573.9788754885884,
+      0.8,
+      387.6333750761082
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Bandera de Borgoña · mayor",
+    "file": "092_Bandera_de_Borgona_mayor.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      31.55,
+      5.405300628839514,
+      21.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Bandera de Borgoña · trinquete",
+    "file": "093_Bandera_de_Borgona_trinquete.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      28.55000000000001,
+      5.404700417824765,
+      19.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Pabellón español · mesana",
+    "file": "094_Pabellon_espanol_mesana.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      28.55000000000001,
+      5.8932187846720225,
+      19.0
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Peana · mitad 1",
+    "file": "095_Peana_mitad_1.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      155.0,
+      100.556387855434,
+      29.5
+    ],
+    "centered_for_print": true
+  },
+  {
+    "part": "Peana · mitad 2",
+    "file": "096_Peana_mitad_2.stl",
+    "units": "mm",
+    "dimensions_mm": [
+      150.0,
+      100.0,
+      29.5
+    ],
+    "centered_for_print": true
+  }
+]

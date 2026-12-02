@@ -1,0 +1,3158 @@
+[
+  {
+    "name": "Casco 1 · babor",
+    "vertices": 10598,
+    "triangles": 20260,
+    "watertight": true,
+    "volume_mm3": 94857.62738036386,
+    "bounds_mm": [
+      [
+        -252.44000244140625,
+        -71.69186401367188,
+        0.39833202958106995
+      ],
+      [
+        -85.01000213623047,
+        0.0,
+        141.99986267089844
+      ]
+    ],
+    "step": "1 · Casco",
+    "explode": [
+      0,
+      -75,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -75,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Balaustrada 1 · babor",
+    "vertices": 2838,
+    "triangles": 5320,
+    "watertight": true,
+    "volume_mm3": 1040.5111219398084,
+    "bounds_mm": [
+      [
+        -250.51859772100093,
+        -62.66248222956166,
+        111.1
+      ],
+      [
+        -85.125,
+        -25.174324117095228,
+        152.43676577042032
+      ]
+    ],
+    "step": "2b · Barandillas",
+    "explode": [
+      0,
+      -65,
+      45
+    ],
+    "path": [
+      [
+        0,
+        0,
+        40
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Pasador de crujía 1.-42",
+    "vertices": 30,
+    "triangles": 56,
+    "watertight": true,
+    "volume_mm3": 36.49862554737327,
+    "bounds_mm": [
+      [
+        -211.775,
+        -5.7,
+        6.21189632057878
+      ],
+      [
+        -209.67499999999998,
+        5.2,
+        8.25924493616061
+      ]
+    ],
+    "step": "0c · Pasadores",
+    "explode": [
+      0,
+      -55,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -30,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Pasador de crujía 1.+42",
+    "vertices": 30,
+    "triangles": 56,
+    "watertight": true,
+    "volume_mm3": 36.49862554737293,
+    "bounds_mm": [
+      [
+        -127.77499999999999,
+        -5.7,
+        2.176325692209085
+      ],
+      [
+        -125.675,
+        5.2,
+        4.223674307790915
+      ]
+    ],
+    "step": "0c · Pasadores",
+    "explode": [
+      0,
+      -55,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -30,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Casco 1 · estribor",
+    "vertices": 10541,
+    "triangles": 20134,
+    "watertight": true,
+    "volume_mm3": 94994.78746735452,
+    "bounds_mm": [
+      [
+        -252.44000244140625,
+        0.0,
+        0.39833202958106995
+      ],
+      [
+        -85.01000213623047,
+        71.69186401367188,
+        141.99986267089844
+      ]
+    ],
+    "step": "1 · Casco",
+    "explode": [
+      0,
+      75,
+      0
+    ],
+    "path": [
+      [
+        0,
+        75,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Balaustrada 1 · estribor",
+    "vertices": 2838,
+    "triangles": 5320,
+    "watertight": true,
+    "volume_mm3": 1040.5111219398086,
+    "bounds_mm": [
+      [
+        -250.51859772100093,
+        25.174324117095228,
+        111.1
+      ],
+      [
+        -85.125,
+        62.66248222956166,
+        152.43676577042032
+      ]
+    ],
+    "step": "2b · Barandillas",
+    "explode": [
+      0,
+      65,
+      45
+    ],
+    "path": [
+      [
+        0,
+        0,
+        40
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Casco 2 · babor",
+    "vertices": 10517,
+    "triangles": 20206,
+    "watertight": true,
+    "volume_mm3": 82897.09320609682,
+    "bounds_mm": [
+      [
+        -84.98999786376953,
+        -81.327536660986,
+        0.3033049404621124
+      ],
+      [
+        85.12218475341797,
+        -2.1500000953674316,
+        112.0999984741211
+      ]
+    ],
+    "step": "1 · Casco",
+    "explode": [
+      0,
+      -75,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -75,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Balaustrada 2 · babor",
+    "vertices": 2966,
+    "triangles": 5560,
+    "watertight": true,
+    "volume_mm3": 1057.0844213904752,
+    "bounds_mm": [
+      [
+        -84.875,
+        -69.62857399959567,
+        92.8
+      ],
+      [
+        85.15144853806238,
+        -60.66141940821621,
+        122.6
+      ]
+    ],
+    "step": "2b · Barandillas",
+    "explode": [
+      0,
+      -65,
+      45
+    ],
+    "path": [
+      [
+        0,
+        0,
+        40
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Pasador de crujía 2.-42",
+    "vertices": 30,
+    "triangles": 56,
+    "watertight": true,
+    "volume_mm3": 36.49862554737317,
+    "bounds_mm": [
+      [
+        -43.05,
+        -5.7,
+        2.176325692209085
+      ],
+      [
+        -40.95,
+        5.2,
+        4.223674307790915
+      ]
+    ],
+    "step": "0c · Pasadores",
+    "explode": [
+      0,
+      -55,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -30,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Pasador de crujía 2.+42",
+    "vertices": 30,
+    "triangles": 56,
+    "watertight": true,
+    "volume_mm3": 36.4986255473732,
+    "bounds_mm": [
+      [
+        40.95,
+        -5.7,
+        2.176325692209085
+      ],
+      [
+        43.05,
+        5.2,
+        4.223674307790915
+      ]
+    ],
+    "step": "0c · Pasadores",
+    "explode": [
+      0,
+      -55,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -30,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Casco 2 · estribor",
+    "vertices": 10450,
+    "triangles": 20044,
+    "watertight": true,
+    "volume_mm3": 83168.65776145483,
+    "bounds_mm": [
+      [
+        -84.98999786376953,
+        2.1500000953674316,
+        0.3033049404621124
+      ],
+      [
+        85.12218475341797,
+        81.327536660986,
+        112.0999984741211
+      ]
+    ],
+    "step": "1 · Casco",
+    "explode": [
+      0,
+      75,
+      0
+    ],
+    "path": [
+      [
+        0,
+        75,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Balaustrada 2 · estribor",
+    "vertices": 2966,
+    "triangles": 5560,
+    "watertight": true,
+    "volume_mm3": 1057.0844213904754,
+    "bounds_mm": [
+      [
+        -84.875,
+        60.66141940821621,
+        92.8
+      ],
+      [
+        85.15144853806238,
+        69.62857399959567,
+        122.6
+      ]
+    ],
+    "step": "2b · Barandillas",
+    "explode": [
+      0,
+      65,
+      45
+    ],
+    "path": [
+      [
+        0,
+        0,
+        40
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Casco 3 · babor",
+    "vertices": 10339,
+    "triangles": 19842,
+    "watertight": true,
+    "volume_mm3": 80269.40557274569,
+    "bounds_mm": [
+      [
+        84.76114654541016,
+        -73.8765640258789,
+        0.32880687713623047
+      ],
+      [
+        287.635498046875,
+        0.0,
+        107.99871826171875
+      ]
+    ],
+    "step": "1 · Casco",
+    "explode": [
+      0,
+      -75,
+      0
+    ],
+    "path": [
+      [
+        120,
+        -75,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Balaustrada 3 · babor",
+    "vertices": 2838,
+    "triangles": 5320,
+    "watertight": true,
+    "volume_mm3": 1072.6274628894791,
+    "bounds_mm": [
+      [
+        84.71244953419124,
+        -64.45150626814383,
+        96.53970797861511
+      ],
+      [
+        251.16058113604743,
+        -3.734929797335851,
+        118.17367933191522
+      ]
+    ],
+    "step": "2b · Barandillas",
+    "explode": [
+      0,
+      -65,
+      45
+    ],
+    "path": [
+      [
+        0,
+        0,
+        40
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Pasador de crujía 3.-42",
+    "vertices": 30,
+    "triangles": 56,
+    "watertight": true,
+    "volume_mm3": 36.498625547373,
+    "bounds_mm": [
+      [
+        125.675,
+        -5.7,
+        2.176325692209085
+      ],
+      [
+        127.77499999999999,
+        5.2,
+        4.223674307790915
+      ]
+    ],
+    "step": "0c · Pasadores",
+    "explode": [
+      0,
+      -55,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -30,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Pasador de crujía 3.+42",
+    "vertices": 30,
+    "triangles": 56,
+    "watertight": true,
+    "volume_mm3": 36.498625547373194,
+    "bounds_mm": [
+      [
+        209.67499999999998,
+        -5.7,
+        6.21189632057878
+      ],
+      [
+        211.775,
+        5.2,
+        8.25924493616061
+      ]
+    ],
+    "step": "0c · Pasadores",
+    "explode": [
+      0,
+      -55,
+      0
+    ],
+    "path": [
+      [
+        0,
+        -30,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Casco 3 · estribor",
+    "vertices": 10328,
+    "triangles": 19808,
+    "watertight": true,
+    "volume_mm3": 80432.84421132806,
+    "bounds_mm": [
+      [
+        84.76114654541016,
+        0.0,
+        0.3289918601512909
+      ],
+      [
+        287.635498046875,
+        73.8765640258789,
+        107.99871826171875
+      ]
+    ],
+    "step": "1 · Casco",
+    "explode": [
+      0,
+      75,
+      0
+    ],
+    "path": [
+      [
+        120,
+        75,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Balaustrada 3 · estribor",
+    "vertices": 2838,
+    "triangles": 5320,
+    "watertight": true,
+    "volume_mm3": 1072.6274628894798,
+    "bounds_mm": [
+      [
+        84.71244953419124,
+        3.734929797335851,
+        96.53970797861511
+      ],
+      [
+        251.16058113604743,
+        64.45150626814383,
+        118.17367933191522
+      ]
+    ],
+    "step": "2b · Barandillas",
+    "explode": [
+      0,
+      65,
+      45
+    ],
+    "path": [
+      [
+        0,
+        0,
+        40
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cubierta 1 · babor",
+    "vertices": 3024,
+    "triangles": 5724,
+    "watertight": true,
+    "volume_mm3": 17740.773110539547,
+    "bounds_mm": [
+      [
+        -249.25,
+        -64.5444107055664,
+        103.18000030517578
+      ],
+      [
+        -85.0,
+        -0.0,
+        136.342356633905
+      ]
+    ],
+    "step": "2 · Cubiertas",
+    "explode": [
+      0,
+      -45,
+      70
+    ],
+    "path": [
+      [
+        0,
+        0,
+        100
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cubierta 1 · estribor",
+    "vertices": 3024,
+    "triangles": 5724,
+    "watertight": true,
+    "volume_mm3": 17740.773109942904,
+    "bounds_mm": [
+      [
+        -249.25,
+        0.0,
+        103.18000030517578
+      ],
+      [
+        -85.0,
+        64.5444107055664,
+        136.342356633905
+      ]
+    ],
+    "step": "2 · Cubiertas",
+    "explode": [
+      0,
+      45,
+      70
+    ],
+    "path": [
+      [
+        0,
+        0,
+        100
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cubierta 2 · babor",
+    "vertices": 4406,
+    "triangles": 8300,
+    "watertight": true,
+    "volume_mm3": 26290.18639654004,
+    "bounds_mm": [
+      [
+        -85.0,
+        -73.04548645019531,
+        85.02394104003906
+      ],
+      [
+        85.0,
+        -0.0,
+        106.50522590264507
+      ]
+    ],
+    "step": "2 · Cubiertas",
+    "explode": [
+      0,
+      -45,
+      70
+    ],
+    "path": [
+      [
+        0,
+        0,
+        100
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cubierta 2 · estribor",
+    "vertices": 4406,
+    "triangles": 8300,
+    "watertight": true,
+    "volume_mm3": 26290.18640221798,
+    "bounds_mm": [
+      [
+        -85.0,
+        0.0,
+        85.02394104003906
+      ],
+      [
+        85.0,
+        73.04548645019531,
+        106.50522590264507
+      ]
+    ],
+    "step": "2 · Cubiertas",
+    "explode": [
+      0,
+      45,
+      70
+    ],
+    "path": [
+      [
+        0,
+        0,
+        100
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cubierta 3 · babor",
+    "vertices": 2766,
+    "triangles": 5252,
+    "watertight": true,
+    "volume_mm3": 16419.200248742844,
+    "bounds_mm": [
+      [
+        85.0,
+        -67.3790054321289,
+        86.65876007080078
+      ],
+      [
+        249.25,
+        -0.0,
+        101.73628234863281
+      ]
+    ],
+    "step": "2 · Cubiertas",
+    "explode": [
+      0,
+      -45,
+      70
+    ],
+    "path": [
+      [
+        0,
+        0,
+        100
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cubierta 3 · estribor",
+    "vertices": 2766,
+    "triangles": 5252,
+    "watertight": true,
+    "volume_mm3": 16419.200333886543,
+    "bounds_mm": [
+      [
+        85.0,
+        0.0,
+        86.65876007080078
+      ],
+      [
+        249.25,
+        67.3790054321289,
+        101.73628234863281
+      ]
+    ],
+    "step": "2 · Cubiertas",
+    "explode": [
+      0,
+      45,
+      70
+    ],
+    "path": [
+      [
+        0,
+        0,
+        100
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Falsa quilla · 4 mm",
+    "vertices": 2122,
+    "triangles": 4264,
+    "watertight": true,
+    "volume_mm3": 22722.99328112857,
+    "bounds_mm": [
+      [
+        -252.4499969482422,
+        -2.0,
+        0.0
+      ],
+      [
+        252.4499969482422,
+        2.0,
+        38.0
+      ]
+    ],
+    "step": "0a · Falsa quilla",
+    "explode": [
+      0,
+      0,
+      -45
+    ],
+    "path": null,
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C01",
+    "vertices": 298,
+    "triangles": 592,
+    "watertight": true,
+    "volume_mm3": 4368.932428285162,
+    "bounds_mm": [
+      [
+        -225.1999969482422,
+        -34.94974136352539,
+        8.601136207580566
+      ],
+      [
+        -221.1999969482422,
+        34.94974136352539,
+        131.3000030517578
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C02",
+    "vertices": 298,
+    "triangles": 592,
+    "watertight": true,
+    "volume_mm3": 4725.460070167687,
+    "bounds_mm": [
+      [
+        -188.0,
+        -53.74827575683594,
+        0.03159278631210327
+      ],
+      [
+        -184.0,
+        53.74827575683594,
+        119.5999984741211
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C03",
+    "vertices": 298,
+    "triangles": 592,
+    "watertight": true,
+    "volume_mm3": 4726.275931829283,
+    "bounds_mm": [
+      [
+        -150.8000030517578,
+        -53.748294830322266,
+        0.0
+      ],
+      [
+        -146.8000030517578,
+        53.748294830322266,
+        119.5999984741211
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C04",
+    "vertices": 298,
+    "triangles": 592,
+    "watertight": true,
+    "volume_mm3": 4696.310460452999,
+    "bounds_mm": [
+      [
+        -113.5999984741211,
+        -68.34513854980469,
+        0.0
+      ],
+      [
+        -109.5999984741211,
+        68.34513854980469,
+        103.4000015258789
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C05",
+    "vertices": 298,
+    "triangles": 592,
+    "watertight": true,
+    "volume_mm3": 4696.310460452968,
+    "bounds_mm": [
+      [
+        -76.4000015258789,
+        -68.34513854980469,
+        0.0
+      ],
+      [
+        -72.4000015258789,
+        68.34513854980469,
+        103.4000015258789
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C06",
+    "vertices": 294,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 4555.5160025835385,
+    "bounds_mm": [
+      [
+        -39.20000076293945,
+        -76.43804168701172,
+        0.0
+      ],
+      [
+        -35.20000076293945,
+        76.43804168701172,
+        86.30000305175781
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C07",
+    "vertices": 294,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 4555.51600258354,
+    "bounds_mm": [
+      [
+        -2.0,
+        -76.43804168701172,
+        0.0
+      ],
+      [
+        2.0,
+        76.43804168701172,
+        86.30000305175781
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C08",
+    "vertices": 294,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 4420.567704889839,
+    "bounds_mm": [
+      [
+        35.20000076293945,
+        -72.63689422607422,
+        0.0
+      ],
+      [
+        39.20000076293945,
+        72.63689422607422,
+        85.0999984741211
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C09",
+    "vertices": 294,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 4420.567704889841,
+    "bounds_mm": [
+      [
+        72.4000015258789,
+        -72.63689422607422,
+        0.0
+      ],
+      [
+        76.4000015258789,
+        72.63689422607422,
+        85.0999984741211
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C10",
+    "vertices": 294,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 4286.137564321044,
+    "bounds_mm": [
+      [
+        109.5999984741211,
+        -61.94987869262695,
+        0.0
+      ],
+      [
+        113.5999984741211,
+        61.94987869262695,
+        93.0
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C11",
+    "vertices": 294,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 4286.137564321044,
+    "bounds_mm": [
+      [
+        146.8000030517578,
+        -61.94987869262695,
+        0.0
+      ],
+      [
+        150.8000030517578,
+        61.94987869262695,
+        93.0
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C12",
+    "vertices": 296,
+    "triangles": 588,
+    "watertight": true,
+    "volume_mm3": 3683.980247711666,
+    "bounds_mm": [
+      [
+        184.0,
+        -36.649749755859375,
+        0.03159278631210327
+      ],
+      [
+        188.0,
+        36.649749755859375,
+        96.69999694824219
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cuaderna C13",
+    "vertices": 292,
+    "triangles": 580,
+    "watertight": true,
+    "volume_mm3": 3467.466258325037,
+    "bounds_mm": [
+      [
+        221.1999969482422,
+        -36.64676284790039,
+        8.601136207580566
+      ],
+      [
+        225.1999969482422,
+        36.64676284790039,
+        96.69999694824219
+      ]
+    ],
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Enjaretado de proa",
+    "vertices": 168,
+    "triangles": 252,
+    "watertight": true,
+    "volume_mm3": 2552.4,
+    "bounds_mm": [
+      [
+        34.5,
+        -13.5,
+        88.3
+      ],
+      [
+        69.5,
+        13.5,
+        91.39999999999999
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      95
+    ],
+    "path": [
+      [
+        0,
+        0,
+        90
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Enjaretado de popa",
+    "vertices": 136,
+    "triangles": 204,
+    "watertight": true,
+    "volume_mm3": 1768.3999999999978,
+    "bounds_mm": [
+      [
+        -106.5,
+        -11.5,
+        106.6
+      ],
+      [
+        -77.5,
+        11.5,
+        109.69999999999999
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      95
+    ],
+    "path": [
+      [
+        0,
+        0,
+        90
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Enjaretado del castillo",
+    "vertices": 120,
+    "triangles": 180,
+    "watertight": true,
+    "volume_mm3": 1262.0,
+    "bounds_mm": [
+      [
+        177.5,
+        -9.5,
+        99.9
+      ],
+      [
+        202.5,
+        9.5,
+        103.0
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      95
+    ],
+    "path": [
+      [
+        0,
+        0,
+        90
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cabrestante principal",
+    "vertices": 344,
+    "triangles": 640,
+    "watertight": true,
+    "volume_mm3": 1773.9888540427562,
+    "bounds_mm": [
+      [
+        90.0,
+        -15.0,
+        95.54221912658186
+      ],
+      [
+        120.0,
+        15.0,
+        113.54221912658186
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      95
+    ],
+    "path": [
+      [
+        0,
+        0,
+        90
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Bote auxiliar",
+    "vertices": 3894,
+    "triangles": 7372,
+    "watertight": true,
+    "volume_mm3": 5086.351367972361,
+    "bounds_mm": [
+      [
+        -73.84382413554108,
+        -12.37442263245203,
+        89.56
+      ],
+      [
+        -17.92426560374104,
+        12.37442263245203,
+        114.88647769135282
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      -35,
+      110
+    ],
+    "path": [
+      [
+        0,
+        0,
+        100
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Escalera del alcázar",
+    "vertices": 224,
+    "triangles": 400,
+    "watertight": true,
+    "volume_mm3": 197.61328406318808,
+    "bounds_mm": [
+      [
+        -137.42926435797511,
+        -6.25,
+        107.03591392893114
+      ],
+      [
+        -111.5707356420249,
+        6.25,
+        127.01370172680383
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        85
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Escalera del castillo",
+    "vertices": 224,
+    "triangles": 400,
+    "watertight": true,
+    "volume_mm3": 161.5935335126495,
+    "bounds_mm": [
+      [
+        131.79228745975539,
+        -23.75,
+        96.5176206844481
+      ],
+      [
+        154.20771254024461,
+        -12.25,
+        104.57905927233725
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        85
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Bitas y bombas -102",
+    "vertices": 76,
+    "triangles": 132,
+    "watertight": true,
+    "volume_mm3": 687.75,
+    "bounds_mm": [
+      [
+        -104.0,
+        -16.5,
+        105.6
+      ],
+      [
+        -100.0,
+        16.5,
+        123.6
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        85
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Bitas y bombas +115",
+    "vertices": 76,
+    "triangles": 132,
+    "watertight": true,
+    "volume_mm3": 687.75,
+    "bounds_mm": [
+      [
+        113.0,
+        -16.5,
+        95.2
+      ],
+      [
+        117.0,
+        16.5,
+        113.2
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        85
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Mesa de guarnición -155",
+    "vertices": 196,
+    "triangles": 344,
+    "watertight": true,
+    "volume_mm3": 400.0929544932778,
+    "bounds_mm": [
+      [
+        -165.0,
+        -45.23006347450256,
+        127.30000000000001
+      ],
+      [
+        -145.0,
+        45.23006347450256,
+        134.8
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      85
+    ],
+    "path": [
+      [
+        0,
+        0,
+        80
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Mesa de guarnición +0",
+    "vertices": 196,
+    "triangles": 344,
+    "watertight": true,
+    "volume_mm3": 400.092954493277,
+    "bounds_mm": [
+      [
+        -10.0,
+        -66.96246986672168,
+        94.0
+      ],
+      [
+        10.0,
+        66.96246986672168,
+        101.5
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      85
+    ],
+    "path": [
+      [
+        0,
+        0,
+        80
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Mesa de guarnición +145",
+    "vertices": 196,
+    "triangles": 344,
+    "watertight": true,
+    "volume_mm3": 400.0929544932773,
+    "bounds_mm": [
+      [
+        135.0,
+        -53.37777514453611,
+        100.7
+      ],
+      [
+        155.0,
+        53.37777514453611,
+        108.2
+      ]
+    ],
+    "step": "3 · Equipo de cubierta",
+    "explode": [
+      0,
+      0,
+      85
+    ],
+    "path": [
+      [
+        0,
+        0,
+        80
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 01",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248989,
+    "bounds_mm": [
+      [
+        -183.0,
+        -60.129083290523994,
+        53.910180233709646
+      ],
+      [
+        -173.0,
+        -39.20908329052399,
+        60.92903612738467
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 02",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248976,
+    "bounds_mm": [
+      [
+        -143.0,
+        -63.18319984765652,
+        53.59328579916815
+      ],
+      [
+        -133.0,
+        -42.263199847656516,
+        60.612141692843174
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 03",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248978,
+    "bounds_mm": [
+      [
+        -103.0,
+        -75.72338402757025,
+        53.27639136462666
+      ],
+      [
+        -93.0,
+        -54.803384027570246,
+        60.295247258301686
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 04",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248978,
+    "bounds_mm": [
+      [
+        -63.0,
+        -79.8443662227408,
+        52.959496930085166
+      ],
+      [
+        -53.0,
+        -58.9243662227408,
+        59.97835282376019
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 05",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248985,
+    "bounds_mm": [
+      [
+        -23.0,
+        -85.747536660986,
+        52.64260249554367
+      ],
+      [
+        -13.0,
+        -64.827536660986,
+        59.661458389218694
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 06",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248984,
+    "bounds_mm": [
+      [
+        17.0,
+        -83.42688699391816,
+        52.67429193899782
+      ],
+      [
+        27.0,
+        -62.50688699391816,
+        59.69314783267284
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 07",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248982,
+    "bounds_mm": [
+      [
+        57.0,
+        -82.13407305871121,
+        52.991186373539314
+      ],
+      [
+        67.0,
+        -61.21407305871121,
+        60.01004226721434
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 08",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.856311624898,
+    "bounds_mm": [
+      [
+        97.0,
+        -72.66904223570782,
+        53.30808080808081
+      ],
+      [
+        107.0,
+        -51.74904223570782,
+        60.326936701755834
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 09",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248978,
+    "bounds_mm": [
+      [
+        135.0,
+        -70.83741584630249,
+        53.60913052089523
+      ],
+      [
+        145.0,
+        -49.91741584630249,
+        60.62798641457025
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 10",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 585.8177603466737,
+    "bounds_mm": [
+      [
+        -207.0,
+        -54.50377675233097,
+        104.5018428510972
+      ],
+      [
+        -197.0,
+        -35.58377675233097,
+        111.52069874477222
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        20,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 11",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 585.8177603466739,
+    "bounds_mm": [
+      [
+        -165.0,
+        -60.45733982005322,
+        100.30000000000001
+      ],
+      [
+        -155.0,
+        -41.53733982005322,
+        107.31885589367504
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        20,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 12",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 585.8177603466714,
+    "bounds_mm": [
+      [
+        161.0,
+        -57.92693528951435,
+        75.34152347775925
+      ],
+      [
+        171.0,
+        -39.006935289514345,
+        82.36037937143428
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        6,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 13",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 585.8177603466742,
+    "bounds_mm": [
+      [
+        200.0,
+        -44.00597939296407,
+        77.4
+      ],
+      [
+        210.0,
+        -25.08597939296407,
+        84.41885589367503
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      -105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        6,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 14",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248989,
+    "bounds_mm": [
+      [
+        -183.0,
+        39.20908329052399,
+        53.910180233709646
+      ],
+      [
+        -173.0,
+        60.129083290523994,
+        60.92903612738467
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 15",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248981,
+    "bounds_mm": [
+      [
+        -143.0,
+        42.263199847656516,
+        53.59328579916815
+      ],
+      [
+        -133.0,
+        63.18319984765652,
+        60.612141692843174
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 16",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248978,
+    "bounds_mm": [
+      [
+        -103.0,
+        54.803384027570246,
+        53.27639136462666
+      ],
+      [
+        -93.0,
+        75.72338402757025,
+        60.295247258301686
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 17",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248976,
+    "bounds_mm": [
+      [
+        -63.0,
+        58.9243662227408,
+        52.959496930085166
+      ],
+      [
+        -53.0,
+        79.8443662227408,
+        59.97835282376019
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 18",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248985,
+    "bounds_mm": [
+      [
+        -23.0,
+        64.827536660986,
+        52.64260249554367
+      ],
+      [
+        -13.0,
+        85.747536660986,
+        59.661458389218694
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 19",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248982,
+    "bounds_mm": [
+      [
+        17.0,
+        62.50688699391816,
+        52.67429193899782
+      ],
+      [
+        27.0,
+        83.42688699391816,
+        59.69314783267284
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 20",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248985,
+    "bounds_mm": [
+      [
+        57.0,
+        61.21407305871121,
+        52.991186373539314
+      ],
+      [
+        67.0,
+        82.13407305871121,
+        60.01004226721434
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 21",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.856311624898,
+    "bounds_mm": [
+      [
+        97.0,
+        51.74904223570782,
+        53.30808080808081
+      ],
+      [
+        107.0,
+        72.66904223570782,
+        60.326936701755834
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 22",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 604.8563116248984,
+    "bounds_mm": [
+      [
+        135.0,
+        49.91741584630249,
+        53.60913052089523
+      ],
+      [
+        145.0,
+        70.83741584630249,
+        60.62798641457025
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -45,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 23",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 585.8177603466737,
+    "bounds_mm": [
+      [
+        -207.0,
+        35.58377675233097,
+        104.5018428510972
+      ],
+      [
+        -197.0,
+        54.50377675233097,
+        111.52069874477222
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -20,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 24",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 585.8177603466739,
+    "bounds_mm": [
+      [
+        -165.0,
+        41.53733982005322,
+        100.30000000000001
+      ],
+      [
+        -155.0,
+        60.45733982005322,
+        107.31885589367504
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -20,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 25",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 585.817760346672,
+    "bounds_mm": [
+      [
+        161.0,
+        39.006935289514345,
+        75.34152347775925
+      ],
+      [
+        171.0,
+        57.92693528951435,
+        82.36037937143428
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -6,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 26",
+    "vertices": 332,
+    "triangles": 636,
+    "watertight": true,
+    "volume_mm3": 585.8177603466742,
+    "bounds_mm": [
+      [
+        200.0,
+        25.08597939296407,
+        77.4
+      ],
+      [
+        210.0,
+        44.00597939296407,
+        84.41885589367503
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      0,
+      105,
+      25
+    ],
+    "path": [
+      [
+        0,
+        -6,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Ancla de babor",
+    "vertices": 672,
+    "triangles": 1260,
+    "watertight": true,
+    "volume_mm3": 941.1023281610975,
+    "bounds_mm": [
+      [
+        136.74868696701512,
+        -80.73392229841036,
+        44.65
+      ],
+      [
+        189.0,
+        -53.73392229841036,
+        105.92
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      45,
+      -100,
+      25
+    ],
+    "path": [
+      [
+        35,
+        -35,
+        10
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Ancla de estribor",
+    "vertices": 672,
+    "triangles": 1260,
+    "watertight": true,
+    "volume_mm3": 941.102328161097,
+    "bounds_mm": [
+      [
+        136.76148727736793,
+        53.73392229841036,
+        44.65
+      ],
+      [
+        189.0,
+        80.73392229841036,
+        105.92
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      45,
+      100,
+      25
+    ],
+    "path": [
+      [
+        35,
+        35,
+        10
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Espejo de popa y escudo real",
+    "vertices": 19362,
+    "triangles": 37232,
+    "watertight": true,
+    "volume_mm3": 50901.676932521135,
+    "bounds_mm": [
+      [
+        -268.1,
+        -52.0,
+        82.0
+      ],
+      [
+        -252.4499969482422,
+        52.0,
+        166.22449538527277
+      ]
+    ],
+    "step": "2c · Espejo y timón",
+    "explode": [
+      -95,
+      0,
+      55
+    ],
+    "path": [
+      [
+        -70,
+        0,
+        20
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Cañón 27 · caza de popa",
+    "vertices": 206,
+    "triangles": 404,
+    "watertight": true,
+    "volume_mm3": 504.669740277632,
+    "bounds_mm": [
+      [
+        -267.4,
+        -4.0,
+        90.0
+      ],
+      [
+        -242.5,
+        4.0,
+        97.96961550602441
+      ]
+    ],
+    "step": "5 · Artillería y anclas",
+    "explode": [
+      -110,
+      0,
+      25
+    ],
+    "path": [
+      [
+        45,
+        0,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Timón y guardatimones",
+    "vertices": 36,
+    "triangles": 56,
+    "watertight": true,
+    "volume_mm3": 10602.0,
+    "bounds_mm": [
+      [
+        -264.0,
+        -14.5,
+        2.0
+      ],
+      [
+        -259.0,
+        14.5,
+        84.0
+      ]
+    ],
+    "step": "2c · Espejo y timón",
+    "explode": [
+      -85,
+      0,
+      -20
+    ],
+    "path": [
+      [
+        -60,
+        0,
+        0
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Farol de popa 1",
+    "vertices": 204,
+    "triangles": 368,
+    "watertight": true,
+    "volume_mm3": 864.6204109845048,
+    "bounds_mm": [
+      [
+        -259.6,
+        -43.05,
+        158.0
+      ],
+      [
+        -248.4,
+        -32.95,
+        189.8
+      ]
+    ],
+    "step": "6 · Coronamiento y banderas",
+    "explode": [
+      -95,
+      -57.0,
+      85
+    ],
+    "path": [
+      [
+        -60,
+        0,
+        60
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Farol de popa 2",
+    "vertices": 204,
+    "triangles": 368,
+    "watertight": true,
+    "volume_mm3": 879.6204109845048,
+    "bounds_mm": [
+      [
+        -259.6,
+        -5.05,
+        158.0
+      ],
+      [
+        -248.4,
+        5.05,
+        194.8
+      ]
+    ],
+    "step": "6 · Coronamiento y banderas",
+    "explode": [
+      -95,
+      0.0,
+      85
+    ],
+    "path": [
+      [
+        -60,
+        0,
+        60
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Farol de popa 3",
+    "vertices": 204,
+    "triangles": 368,
+    "watertight": true,
+    "volume_mm3": 864.6204109845048,
+    "bounds_mm": [
+      [
+        -259.6,
+        32.95,
+        158.0
+      ],
+      [
+        -248.4,
+        43.05,
+        189.8
+      ]
+    ],
+    "step": "6 · Coronamiento y banderas",
+    "explode": [
+      -95,
+      57.0,
+      85
+    ],
+    "path": [
+      [
+        -60,
+        0,
+        60
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Palo mayor · tramo inferior",
+    "vertices": 6626,
+    "triangles": 12904,
+    "watertight": true,
+    "volume_mm3": 15343.03172548369,
+    "bounds_mm": [
+      [
+        -15.95,
+        -77.0,
+        85.5
+      ],
+      [
+        15.75,
+        77.0,
+        310.0
+      ]
+    ],
+    "step": "4 · Arboladura",
+    "explode": [
+      0,
+      0,
+      150
+    ],
+    "path": [
+      [
+        0,
+        0,
+        125
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Palo mayor · tramo superior",
+    "vertices": 5552,
+    "triangles": 10944,
+    "watertight": true,
+    "volume_mm3": 6912.301612218097,
+    "bounds_mm": [
+      [
+        -15.95,
+        -66.85218129842467,
+        94.59889057124545
+      ],
+      [
+        7.55,
+        66.85218129842467,
+        505.0
+      ]
+    ],
+    "step": "4 · Arboladura",
+    "explode": [
+      0,
+      0,
+      225
+    ],
+    "path": [
+      [
+        0,
+        0,
+        190
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Trinquete · tramo inferior",
+    "vertices": 6098,
+    "triangles": 11864,
+    "watertight": true,
+    "volume_mm3": 11570.936594495817,
+    "bounds_mm": [
+      [
+        129.05,
+        -64.0,
+        92.19999694824219
+      ],
+      [
+        160.75,
+        64.0,
+        282.0
+      ]
+    ],
+    "step": "4 · Arboladura",
+    "explode": [
+      0,
+      0,
+      150
+    ],
+    "path": [
+      [
+        0,
+        0,
+        125
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Trinquete · tramo superior",
+    "vertices": 5294,
+    "triangles": 10432,
+    "watertight": true,
+    "volume_mm3": 5868.895002477944,
+    "bounds_mm": [
+      [
+        129.05,
+        -53.26748657623911,
+        101.29889057124545
+      ],
+      [
+        152.55,
+        53.26748657623911,
+        438.0
+      ]
+    ],
+    "step": "4 · Arboladura",
+    "explode": [
+      0,
+      0,
+      225
+    ],
+    "path": [
+      [
+        0,
+        0,
+        190
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Mesana · tramo inferior",
+    "vertices": 6502,
+    "triangles": 12688,
+    "watertight": true,
+    "volume_mm3": 16436.574709537774,
+    "bounds_mm": [
+      [
+        -227.0887797900263,
+        -54.210751717171,
+        118.80000000000001
+      ],
+      [
+        -75.60748013998247,
+        54.210751717171,
+        375.45498494071296
+      ]
+    ],
+    "step": "4 · Arboladura",
+    "explode": [
+      0,
+      0,
+      150
+    ],
+    "path": [
+      [
+        0,
+        0,
+        125
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Bauprés y cebadera",
+    "vertices": 3562,
+    "triangles": 7056,
+    "watertight": true,
+    "volume_mm3": 7817.359431457561,
+    "bounds_mm": [
+      [
+        211.0,
+        -36.0,
+        94.9
+      ],
+      [
+        419.0463167927721,
+        36.0,
+        180.21348615516567
+      ]
+    ],
+    "step": "4b · Bauprés",
+    "explode": [
+      145,
+      0,
+      65
+    ],
+    "path": [
+      [
+        0,
+        0,
+        80
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Estays principales",
+    "vertices": 90,
+    "triangles": 160,
+    "watertight": true,
+    "volume_mm3": 585.1276740324944,
+    "bounds_mm": [
+      [
+        -155.18417201154134,
+        -0.4,
+        104.65172487405572
+      ],
+      [
+        418.79470347704705,
+        0.4,
+        492.28509995016395
+      ]
+    ],
+    "step": "4c · Estays",
+    "explode": [
+      0,
+      -90,
+      40
+    ],
+    "path": null,
+    "manual_flexible": true
+  },
+  {
+    "name": "Bandera de Borgoña · mayor",
+    "vertices": 304,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 524.1204921687822,
+    "bounds_mm": [
+      [
+        -31.0,
+        -1.7688939181562424,
+        525.5
+      ],
+      [
+        0.55,
+        3.6364067106832723,
+        546.5
+      ]
+    ],
+    "step": "6 · Coronamiento y banderas",
+    "explode": [
+      -55,
+      0,
+      235
+    ],
+    "path": [
+      [
+        -35,
+        0,
+        170
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Bandera de Borgoña · trinquete",
+    "vertices": 304,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 445.5979171978656,
+    "bounds_mm": [
+      [
+        117.0,
+        -1.7688939181562424,
+        457.0
+      ],
+      [
+        145.55,
+        3.635806499668523,
+        476.0
+      ]
+    ],
+    "step": "6 · Coronamiento y banderas",
+    "explode": [
+      -55,
+      0,
+      235
+    ],
+    "path": [
+      [
+        -35,
+        0,
+        170
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Pabellón español · mesana",
+    "vertices": 304,
+    "triangles": 584,
+    "watertight": true,
+    "volume_mm3": 686.5601737253436,
+    "bounds_mm": [
+      [
+        -183.0,
+        -1.7711799726910828,
+        368.0
+      ],
+      [
+        -154.45,
+        4.122038811980939,
+        387.0
+      ]
+    ],
+    "step": "6 · Coronamiento y banderas",
+    "explode": [
+      -55,
+      0,
+      235
+    ],
+    "path": [
+      [
+        -35,
+        0,
+        170
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Peana · mitad 1",
+    "vertices": 14150,
+    "triangles": 28212,
+    "watertight": true,
+    "volume_mm3": 196207.22548153283,
+    "bounds_mm": [
+      [
+        -150.0,
+        -50.55638785543399,
+        -24.0
+      ],
+      [
+        5.0,
+        50.0,
+        5.5
+      ]
+    ],
+    "step": "7 · Peana",
+    "explode": [
+      0,
+      0,
+      -45
+    ],
+    "path": [
+      [
+        0,
+        0,
+        -55
+      ]
+    ],
+    "manual_flexible": false
+  },
+  {
+    "name": "Peana · mitad 2",
+    "vertices": 1140,
+    "triangles": 2232,
+    "watertight": true,
+    "volume_mm3": 195624.85059921982,
+    "bounds_mm": [
+      [
+        0.0,
+        -50.0,
+        -24.0
+      ],
+      [
+        150.0,
+        50.0,
+        5.5
+      ]
+    ],
+    "step": "7 · Peana",
+    "explode": [
+      0,
+      0,
+      -45
+    ],
+    "path": [
+      [
+        0,
+        0,
+        -55
+      ]
+    ],
+    "manual_flexible": false
+  }
+]

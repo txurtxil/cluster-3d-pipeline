@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Falsa quilla · 4 mm",
+    "file": "Falsa_quilla_4_mm.stl",
+    "clearance_file": null,
+    "step": "0a · Falsa quilla",
+    "explode": [
+      0,
+      0,
+      -45
+    ],
+    "path": null,
+    "stl_watertight": true,
+    "triangles": 4264,
+    "outside_clearance_mm3": null
+  },
+  {
+    "name": "Cuaderna C01",
+    "file": "Cuaderna_C01.stl",
+    "clearance_file": "alojamiento_C01.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 592,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C02",
+    "file": "Cuaderna_C02.stl",
+    "clearance_file": "alojamiento_C02.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 592,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C03",
+    "file": "Cuaderna_C03.stl",
+    "clearance_file": "alojamiento_C03.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 592,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C04",
+    "file": "Cuaderna_C04.stl",
+    "clearance_file": "alojamiento_C04.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 592,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C05",
+    "file": "Cuaderna_C05.stl",
+    "clearance_file": "alojamiento_C05.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 592,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C06",
+    "file": "Cuaderna_C06.stl",
+    "clearance_file": "alojamiento_C06.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 584,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C07",
+    "file": "Cuaderna_C07.stl",
+    "clearance_file": "alojamiento_C07.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 584,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C08",
+    "file": "Cuaderna_C08.stl",
+    "clearance_file": "alojamiento_C08.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 584,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C09",
+    "file": "Cuaderna_C09.stl",
+    "clearance_file": "alojamiento_C09.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 584,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C10",
+    "file": "Cuaderna_C10.stl",
+    "clearance_file": "alojamiento_C10.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 584,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C11",
+    "file": "Cuaderna_C11.stl",
+    "clearance_file": "alojamiento_C11.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 584,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C12",
+    "file": "Cuaderna_C12.stl",
+    "clearance_file": "alojamiento_C12.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 588,
+    "outside_clearance_mm3": 0.0
+  },
+  {
+    "name": "Cuaderna C13",
+    "file": "Cuaderna_C13.stl",
+    "clearance_file": "alojamiento_C13.stl",
+    "step": "0b · Cuadernas",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "path": [
+      [
+        0,
+        0,
+        70
+      ]
+    ],
+    "stl_watertight": true,
+    "triangles": 580,
+    "outside_clearance_mm3": 0.0
+  }
+]

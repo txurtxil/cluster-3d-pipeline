@@ -1,0 +1,90 @@
+{
+  "state": {
+    "ready": true,
+    "error": null,
+    "stats": {
+      "parts": 82,
+      "meshes": 278,
+      "triangles": 305534,
+      "geometries": 279,
+      "mode": "capture"
+    },
+    "state": {
+      "ready": true,
+      "mode": "assembled",
+      "currentStep": -1,
+      "selectedName": null,
+      "parts": 82,
+      "triangles": 305534,
+      "animating": false
+    }
+  },
+  "exploded": {
+    "ready": true,
+    "mode": "exploded",
+    "currentStep": -1,
+    "selectedName": null,
+    "parts": 82,
+    "triangles": 305534,
+    "animating": false
+  },
+  "stage": {
+    "ready": true,
+    "mode": "step",
+    "currentStep": 7,
+    "selectedName": null,
+    "parts": 82,
+    "triangles": 305534,
+    "animating": false
+  },
+  "selected": {
+    "ready": true,
+    "mode": "selection",
+    "currentStep": -1,
+    "selectedName": "Palo mayor · tramo inferior",
+    "parts": 82,
+    "triangles": 305534,
+    "animating": false
+  },
+  "final": {
+    "ready": true,
+    "mode": "assembled",
+    "currentStep": -1,
+    "selectedName": null,
+    "parts": 82,
+    "triangles": 305534,
+    "animating": false
+  },
+  "searchOptions": [
+    "Palo mayor · tramo inferior — 4 · Arboladura",
+    "Palo mayor · tramo superior — 4 · Arboladura"
+  ],
+  "downloads": [
+    {
+      "url": "http://127.0.0.1:4174/downloads/Galeon_San_Bartolome_1589_1-72.3mf",
+      "status": 200,
+      "bytes": "3582539"
+    },
+    {
+      "url": "http://127.0.0.1:4174/downloads/Galeon_San_Bartolome_1589_STL.zip",
+      "status": 200,
+      "bytes": "3607128"
+    },
+    {
+      "url": "http://127.0.0.1:4174/downloads/Galeon_San_Bartolome_1589.glb",
+      "status": 200,
+      "bytes": "7480072"
+    }
+  ],
+  "metrics": {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 4345,
+    "resources": 12,
+    "transfer": 10984739,
+    "loadSeconds": 6.44
+  },
+  "console": [],
+  "pageErrors": [],
+  "requestFailed": []
+}

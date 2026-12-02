@@ -1,0 +1,1670 @@
+[
+  {
+    "a": "Ancla de babor",
+    "b": "Casco 3 · babor",
+    "triangle_pairs": 107,
+    "step_a": "5 · Artillería y anclas",
+    "step_b": "1 · Casco",
+    "intersection_volume_mm3": 15.900113482110669,
+    "intersection_bounds_mm": [
+      [
+        136.7529754638672,
+        -65.8091049194336,
+        73.4000015258789
+      ],
+      [
+        172.0,
+        -53.73392105102539,
+        100.69999694824219
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Ancla de babor",
+    "b": "Trinquete · tramo inferior",
+    "triangle_pairs": 135,
+    "step_a": "5 · Artillería y anclas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.4475015908199301,
+    "intersection_bounds_mm": [
+      [
+        136.7847137451172,
+        -61.717533111572266,
+        99.5069808959961
+      ],
+      [
+        149.66014099121094,
+        -61.01708221435547,
+        101.49962615966797
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Ancla de estribor",
+    "b": "Casco 3 · estribor",
+    "triangle_pairs": 113,
+    "step_a": "5 · Artillería y anclas",
+    "step_b": "1 · Casco",
+    "intersection_volume_mm3": 15.900113598653585,
+    "intersection_bounds_mm": [
+      [
+        136.76148986816406,
+        53.73392105102539,
+        73.4000015258789
+      ],
+      [
+        172.0,
+        65.81016540527344,
+        100.69999694824219
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Ancla de estribor",
+    "b": "Trinquete · tramo inferior",
+    "triangle_pairs": 131,
+    "step_a": "5 · Artillería y anclas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.44935724571929825,
+    "intersection_bounds_mm": [
+      [
+        136.78256225585938,
+        61.0501594543457,
+        99.54830169677734
+      ],
+      [
+        149.37261962890625,
+        61.717533111572266,
+        101.49714660644531
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 1 · babor",
+    "b": "Casco 1 · babor",
+    "triangle_pairs": 875,
+    "step_a": "2b · Barandillas",
+    "step_b": "1 · Casco",
+    "intersection_volume_mm3": 16.72778365263476,
+    "intersection_bounds_mm": [
+      [
+        -243.83042907714844,
+        -62.26225280761719,
+        111.0999984741211
+      ],
+      [
+        -91.61956787109375,
+        -26.899272918701172,
+        141.77340698242188
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 1 · babor",
+    "b": "Mesana · tramo inferior",
+    "triangle_pairs": 92,
+    "step_a": "2b · Barandillas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.3351661612158215,
+    "intersection_bounds_mm": [
+      [
+        -164.75405883789062,
+        -50.7178840637207,
+        136.4049530029297
+      ],
+      [
+        -145.07997131347656,
+        -49.78989791870117,
+        138.4786834716797
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 1 · estribor",
+    "b": "Casco 1 · estribor",
+    "triangle_pairs": 866,
+    "step_a": "2b · Barandillas",
+    "step_b": "1 · Casco",
+    "intersection_volume_mm3": 16.743803133664603,
+    "intersection_bounds_mm": [
+      [
+        -243.83042907714844,
+        26.899272918701172,
+        111.0999984741211
+      ],
+      [
+        -91.61956787109375,
+        62.26225280761719,
+        141.77340698242188
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 1 · estribor",
+    "b": "Mesana · tramo inferior",
+    "triangle_pairs": 94,
+    "step_a": "2b · Barandillas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.3351666901802138,
+    "intersection_bounds_mm": [
+      [
+        -164.75405883789062,
+        49.78989791870117,
+        136.4049530029297
+      ],
+      [
+        -145.07997131347656,
+        50.7178840637207,
+        138.4786834716797
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 2 · babor",
+    "b": "Casco 2 · babor",
+    "triangle_pairs": 128,
+    "step_a": "2b · Barandillas",
+    "step_b": "1 · Casco",
+    "intersection_volume_mm3": 0.14186019327938126,
+    "intersection_bounds_mm": [
+      [
+        -78.48999786376953,
+        -69.31275939941406,
+        93.88644409179688
+      ],
+      [
+        7.704164981842041,
+        -61.646541595458984,
+        112.0999984741211
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 2 · babor",
+    "b": "Palo mayor · tramo inferior",
+    "triangle_pairs": 93,
+    "step_a": "2b · Barandillas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.25364393995611406,
+    "intersection_bounds_mm": [
+      [
+        -12.683233261108398,
+        -69.62799835205078,
+        104.216796875
+      ],
+      [
+        2.7119550704956055,
+        -69.10688018798828,
+        105.32764434814453
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 2 · estribor",
+    "b": "Casco 2 · estribor",
+    "triangle_pairs": 128,
+    "step_a": "2b · Barandillas",
+    "step_b": "1 · Casco",
+    "intersection_volume_mm3": 0.14184661924820455,
+    "intersection_bounds_mm": [
+      [
+        -78.48999786376953,
+        61.646541595458984,
+        93.88644409179688
+      ],
+      [
+        7.704164981842041,
+        69.31275939941406,
+        112.0999984741211
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 2 · estribor",
+    "b": "Palo mayor · tramo inferior",
+    "triangle_pairs": 97,
+    "step_a": "2b · Barandillas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.25364336837070495,
+    "intersection_bounds_mm": [
+      [
+        -12.683233261108398,
+        69.10688018798828,
+        104.216796875
+      ],
+      [
+        2.71195650100708,
+        69.62799835205078,
+        105.32764434814453
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 3 · babor",
+    "b": "Casco 3 · babor",
+    "triangle_pairs": 744,
+    "step_a": "2b · Barandillas",
+    "step_b": "1 · Casco",
+    "intersection_volume_mm3": 11.978752664186791,
+    "intersection_bounds_mm": [
+      [
+        106.18587493896484,
+        -57.23556900024414,
+        100.32471466064453
+      ],
+      [
+        243.56649780273438,
+        -15.30258560180664,
+        106.8646240234375
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 3 · babor",
+    "b": "Trinquete · tramo inferior",
+    "triangle_pairs": 130,
+    "step_a": "2b · Barandillas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 1.4596361987032225,
+    "intersection_bounds_mm": [
+      [
+        132.33724975585938,
+        -57.15800094604492,
+        110.4874267578125
+      ],
+      [
+        151.3741455078125,
+        -56.153594970703125,
+        112.15391540527344
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 3 · estribor",
+    "b": "Casco 3 · estribor",
+    "triangle_pairs": 726,
+    "step_a": "2b · Barandillas",
+    "step_b": "1 · Casco",
+    "intersection_volume_mm3": 11.989064441954042,
+    "intersection_bounds_mm": [
+      [
+        106.17669677734375,
+        15.30258560180664,
+        100.32471466064453
+      ],
+      [
+        243.56854248046875,
+        57.23982620239258,
+        106.8646240234375
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Balaustrada 3 · estribor",
+    "b": "Trinquete · tramo inferior",
+    "triangle_pairs": 134,
+    "step_a": "2b · Barandillas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 1.459634520116012,
+    "intersection_bounds_mm": [
+      [
+        132.33724975585938,
+        56.153594970703125,
+        110.4874267578125
+      ],
+      [
+        151.3741455078125,
+        57.15800094604492,
+        112.15391540527344
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Bauprés y cebadera",
+    "b": "Cubierta 3 · babor",
+    "triangle_pairs": 66,
+    "step_a": "4b · Bauprés",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 15.345723407998017,
+    "intersection_bounds_mm": [
+      [
+        213.07293701171875,
+        -4.010305881500244,
+        97.25531005859375
+      ],
+      [
+        222.71095275878906,
+        -0.0,
+        99.81454467773438
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Bauprés y cebadera",
+    "b": "Cubierta 3 · estribor",
+    "triangle_pairs": 70,
+    "step_a": "4b · Bauprés",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 15.345724307389366,
+    "intersection_bounds_mm": [
+      [
+        213.07293701171875,
+        0.0,
+        97.25531005859375
+      ],
+      [
+        222.71095275878906,
+        4.010305881500244,
+        99.81454467773438
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Bauprés y cebadera",
+    "b": "Estays principales",
+    "triangle_pairs": 188,
+    "step_a": "4b · Bauprés",
+    "step_b": "4c · Estays",
+    "intersection_volume_mm3": 96.0582133042185,
+    "intersection_bounds_mm": [
+      [
+        225.92185974121094,
+        -0.4000000059604645,
+        104.65172576904297
+      ],
+      [
+        418.65814208984375,
+        0.4000000059604645,
+        180.1378936767578
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Bitas y bombas +115",
+    "b": "Cubierta 3 · babor",
+    "triangle_pairs": 14,
+    "step_a": "3 · Equipo de cubierta",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 5.456153504696712,
+    "intersection_bounds_mm": [
+      [
+        113.5,
+        -14.5,
+        95.19999694824219
+      ],
+      [
+        116.5,
+        -11.5,
+        95.82473754882812
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Bitas y bombas +115",
+    "b": "Cubierta 3 · estribor",
+    "triangle_pairs": 14,
+    "step_a": "3 · Equipo de cubierta",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 5.45615350469672,
+    "intersection_bounds_mm": [
+      [
+        113.5,
+        11.5,
+        95.19999694824219
+      ],
+      [
+        116.5,
+        14.5,
+        95.82473754882812
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Bitas y bombas -102",
+    "b": "Cubierta 1 · babor",
+    "triangle_pairs": 10,
+    "step_a": "3 · Equipo de cubierta",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 5.607730865478516,
+    "intersection_bounds_mm": [
+      [
+        -103.5,
+        -14.5,
+        105.5999984741211
+      ],
+      [
+        -100.5,
+        -11.5,
+        106.22930145263672
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Bitas y bombas -102",
+    "b": "Cubierta 1 · estribor",
+    "triangle_pairs": 10,
+    "step_a": "3 · Equipo de cubierta",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 5.607730865478516,
+    "intersection_bounds_mm": [
+      [
+        -103.5,
+        11.5,
+        105.5999984741211
+      ],
+      [
+        -100.5,
+        14.5,
+        106.22930145263672
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Bitas y bombas -102",
+    "b": "Enjaretado de popa",
+    "triangle_pairs": 8,
+    "step_a": "3 · Equipo de cubierta",
+    "step_b": "3 · Equipo de cubierta",
+    "intersection_volume_mm3": 0.0,
+    "intersection_bounds_mm": [
+      [
+        -103.5,
+        -11.5,
+        106.5999984741211
+      ],
+      [
+        -100.5,
+        11.5,
+        108.5999984741211
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cabrestante principal",
+    "b": "Cubierta 3 · babor",
+    "triangle_pairs": 16,
+    "step_a": "3 · Equipo de cubierta",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.008264911593803603,
+    "intersection_bounds_mm": [
+      [
+        107.3459243774414,
+        -3.5379292964935303,
+        95.54222106933594
+      ],
+      [
+        108.04560852050781,
+        -3.240000009536743,
+        95.7020492553711
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cabrestante principal",
+    "b": "Cubierta 3 · estribor",
+    "triangle_pairs": 16,
+    "step_a": "3 · Equipo de cubierta",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.008264892914926195,
+    "intersection_bounds_mm": [
+      [
+        107.3459243774414,
+        3.240000009536743,
+        95.54222106933594
+      ],
+      [
+        108.04560852050781,
+        3.5379292964935303,
+        95.7020492553711
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 1 · babor",
+    "b": "Cañón 27 · caza de popa",
+    "triangle_pairs": 21,
+    "step_a": "1 · Casco",
+    "step_b": "5 · Artillería y anclas",
+    "intersection_volume_mm3": 6.3800048828125,
+    "intersection_bounds_mm": [
+      [
+        -252.44000244140625,
+        -4.0,
+        90.0
+      ],
+      [
+        -249.25,
+        0.0,
+        90.5
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 1 · babor",
+    "b": "Cubierta 1 · babor",
+    "triangle_pairs": 154,
+    "step_a": "1 · Casco",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.4509865622012512,
+    "intersection_bounds_mm": [
+      [
+        -249.25,
+        -51.51909255981445,
+        119.13290405273438
+      ],
+      [
+        -142.66546630859375,
+        -1.5097249746322632,
+        136.11532592773438
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 1 · babor",
+    "b": "Mesana · tramo inferior",
+    "triangle_pairs": 480,
+    "step_a": "1 · Casco",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 40.84414683048211,
+    "intersection_bounds_mm": [
+      [
+        -167.0,
+        -54.210750579833984,
+        118.98352813720703
+      ],
+      [
+        -143.0,
+        -53.08491897583008,
+        127.30000305175781
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 1 · babor",
+    "b": "Peana · mitad 1",
+    "triangle_pairs": 37,
+    "step_a": "1 · Casco",
+    "step_b": "7 · Peana",
+    "intersection_volume_mm3": 4.113509306772229,
+    "intersection_bounds_mm": [
+      [
+        -108.16720581054688,
+        -24.274267196655273,
+        4.182635307312012
+      ],
+      [
+        -101.8456802368164,
+        -20.394546508789062,
+        5.459566593170166
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 1 · estribor",
+    "b": "Cañón 27 · caza de popa",
+    "triangle_pairs": 11,
+    "step_a": "1 · Casco",
+    "step_b": "5 · Artillería y anclas",
+    "intersection_volume_mm3": 6.3800048828125,
+    "intersection_bounds_mm": [
+      [
+        -252.44000244140625,
+        0.0,
+        90.0
+      ],
+      [
+        -249.25,
+        4.0,
+        90.5
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 1 · estribor",
+    "b": "Cubierta 1 · estribor",
+    "triangle_pairs": 140,
+    "step_a": "1 · Casco",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.45102502852407395,
+    "intersection_bounds_mm": [
+      [
+        -249.25,
+        7.5486249923706055,
+        119.13290405273438
+      ],
+      [
+        -142.5653839111328,
+        51.5561408996582,
+        136.06134033203125
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 1 · estribor",
+    "b": "Mesana · tramo inferior",
+    "triangle_pairs": 478,
+    "step_a": "1 · Casco",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 40.844144969124045,
+    "intersection_bounds_mm": [
+      [
+        -167.0,
+        53.08491897583008,
+        118.98352813720703
+      ],
+      [
+        -143.0,
+        54.210750579833984,
+        127.30000305175781
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 1 · estribor",
+    "b": "Peana · mitad 1",
+    "triangle_pairs": 35,
+    "step_a": "1 · Casco",
+    "step_b": "7 · Peana",
+    "intersection_volume_mm3": 4.120771992286254,
+    "intersection_bounds_mm": [
+      [
+        -108.16910552978516,
+        20.394079208374023,
+        4.1821441650390625
+      ],
+      [
+        -101.8428726196289,
+        24.27512550354004,
+        5.4596147537231445
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 2 · babor",
+    "b": "Cubierta 2 · babor",
+    "triangle_pairs": 126,
+    "step_a": "1 · Casco",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 14.974854212193735,
+    "intersection_bounds_mm": [
+      [
+        -11.399999618530273,
+        -73.04548645019531,
+        85.98055267333984
+      ],
+      [
+        11.399999618530273,
+        -70.37388610839844,
+        88.52430725097656
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 2 · babor",
+    "b": "Palo mayor · tramo inferior",
+    "triangle_pairs": 878,
+    "step_a": "1 · Casco",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 66.73809951428088,
+    "intersection_bounds_mm": [
+      [
+        -15.0,
+        -74.64583587646484,
+        85.5
+      ],
+      [
+        15.0,
+        -73.48255157470703,
+        94.0
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 2 · estribor",
+    "b": "Cubierta 2 · estribor",
+    "triangle_pairs": 126,
+    "step_a": "1 · Casco",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 14.97485410552036,
+    "intersection_bounds_mm": [
+      [
+        -11.399999618530273,
+        70.37388610839844,
+        85.98055267333984
+      ],
+      [
+        11.399999618530273,
+        73.04548645019531,
+        88.52430725097656
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 2 · estribor",
+    "b": "Palo mayor · tramo inferior",
+    "triangle_pairs": 881,
+    "step_a": "1 · Casco",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 66.73779073680774,
+    "intersection_bounds_mm": [
+      [
+        -15.0,
+        73.48255157470703,
+        85.5
+      ],
+      [
+        15.0,
+        74.64583587646484,
+        94.0
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 3 · babor",
+    "b": "Cubierta 3 · babor",
+    "triangle_pairs": 165,
+    "step_a": "1 · Casco",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 4.539515058756176,
+    "intersection_bounds_mm": [
+      [
+        133.60000610351562,
+        -58.90422821044922,
+        93.0
+      ],
+      [
+        249.25,
+        -0.206820547580719,
+        101.72953796386719
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 3 · babor",
+    "b": "Falsa quilla · 4 mm",
+    "triangle_pairs": 7,
+    "step_a": "1 · Casco",
+    "step_b": "0a · Falsa quilla",
+    "intersection_volume_mm3": 0.0,
+    "intersection_bounds_mm": null,
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 3 · babor",
+    "b": "Peana · mitad 2",
+    "triangle_pairs": 33,
+    "step_a": "1 · Casco",
+    "step_b": "7 · Peana",
+    "intersection_volume_mm3": 2.4561212863455792,
+    "intersection_bounds_mm": [
+      [
+        101.69239044189453,
+        -23.748502731323242,
+        4.2017130851745605
+      ],
+      [
+        107.53057098388672,
+        -20.412765502929688,
+        5.429106712341309
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 3 · babor",
+    "b": "Trinquete · tramo inferior",
+    "triangle_pairs": 752,
+    "step_a": "1 · Casco",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 55.5751612355568,
+    "intersection_bounds_mm": [
+      [
+        130.0,
+        -61.717533111572266,
+        92.19999694824219
+      ],
+      [
+        160.0,
+        -60.55536651611328,
+        100.69999694824219
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 3 · estribor",
+    "b": "Cubierta 3 · estribor",
+    "triangle_pairs": 171,
+    "step_a": "1 · Casco",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 4.522885008405562,
+    "intersection_bounds_mm": [
+      [
+        133.60000610351562,
+        0.206820547580719,
+        93.0
+      ],
+      [
+        249.25,
+        58.90422821044922,
+        101.68230438232422
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 3 · estribor",
+    "b": "Falsa quilla · 4 mm",
+    "triangle_pairs": 11,
+    "step_a": "1 · Casco",
+    "step_b": "0a · Falsa quilla",
+    "intersection_volume_mm3": 0.0,
+    "intersection_bounds_mm": null,
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 3 · estribor",
+    "b": "Peana · mitad 2",
+    "triangle_pairs": 33,
+    "step_a": "1 · Casco",
+    "step_b": "7 · Peana",
+    "intersection_volume_mm3": 2.425529729365462,
+    "intersection_bounds_mm": [
+      [
+        101.70702362060547,
+        20.4144344329834,
+        4.20346212387085
+      ],
+      [
+        107.5301742553711,
+        23.73160171508789,
+        5.428643226623535
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Casco 3 · estribor",
+    "b": "Trinquete · tramo inferior",
+    "triangle_pairs": 754,
+    "step_a": "1 · Casco",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 55.575691433873544,
+    "intersection_bounds_mm": [
+      [
+        130.0,
+        60.55536651611328,
+        92.19999694824219
+      ],
+      [
+        160.0,
+        61.717533111572266,
+        100.69999694824219
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cañón 27 · caza de popa",
+    "b": "Espejo de popa y escudo real",
+    "triangle_pairs": 13,
+    "step_a": "5 · Artillería y anclas",
+    "step_b": "2c · Espejo y timón",
+    "intersection_volume_mm3": 12.20001220703125,
+    "intersection_bounds_mm": [
+      [
+        -255.5,
+        -4.0,
+        90.0
+      ],
+      [
+        -252.4499969482422,
+        4.0,
+        90.5
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C01",
+    "b": "Cubierta 1 · babor",
+    "triangle_pairs": 20,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 2.092826392202369,
+    "intersection_bounds_mm": [
+      [
+        -224.5868682861328,
+        -33.13340759277344,
+        130.7290802001953
+      ],
+      [
+        -221.1999969482422,
+        -29.031885147094727,
+        131.3000030517578
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C01",
+    "b": "Cubierta 1 · estribor",
+    "triangle_pairs": 19,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 2.0928238934289993,
+    "intersection_bounds_mm": [
+      [
+        -224.5868682861328,
+        29.031885147094727,
+        130.7290802001953
+      ],
+      [
+        -221.1999969482422,
+        33.13340759277344,
+        131.3000030517578
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C01",
+    "b": "Falsa quilla · 4 mm",
+    "triangle_pairs": 6,
+    "step_a": "0b · Cuadernas",
+    "step_b": "0a · Falsa quilla",
+    "intersection_volume_mm3": 2.8947401655605063,
+    "intersection_bounds_mm": [
+      [
+        -225.1999969482422,
+        -2.0,
+        20.701135635375977
+      ],
+      [
+        -223.41912841796875,
+        2.0,
+        21.51386833190918
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C03",
+    "b": "Cubierta 1 · babor",
+    "triangle_pairs": 14,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 3.4877497647151614,
+    "intersection_bounds_mm": [
+      [
+        -150.8000030517578,
+        -50.62532424926758,
+        119.09373474121094
+      ],
+      [
+        -146.8000030517578,
+        -46.89077377319336,
+        119.5999984741211
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C03",
+    "b": "Cubierta 1 · estribor",
+    "triangle_pairs": 14,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 3.4877468884224,
+    "intersection_bounds_mm": [
+      [
+        -150.8000030517578,
+        46.89077377319336,
+        119.09373474121094
+      ],
+      [
+        -146.8000030517578,
+        50.62532424926758,
+        119.5999984741211
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C04",
+    "b": "Cubierta 1 · babor",
+    "triangle_pairs": 6,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.013029601379140368,
+    "intersection_bounds_mm": [
+      [
+        -110.26829528808594,
+        -64.45181274414062,
+        103.34878540039062
+      ],
+      [
+        -109.5999984741211,
+        -62.95891189575195,
+        103.4000015258789
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C04",
+    "b": "Cubierta 1 · estribor",
+    "triangle_pairs": 6,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.013029601379140368,
+    "intersection_bounds_mm": [
+      [
+        -110.26829528808594,
+        62.95891189575195,
+        103.34878540039062
+      ],
+      [
+        -109.5999984741211,
+        64.45181274414062,
+        103.4000015258789
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C05",
+    "b": "Cubierta 2 · babor",
+    "triangle_pairs": 14,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 3.763420972023372,
+    "intersection_bounds_mm": [
+      [
+        -76.4000015258789,
+        -64.75074768066406,
+        102.91226959228516
+      ],
+      [
+        -72.4000015258789,
+        -61.351722717285156,
+        103.4000015258789
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C05",
+    "b": "Cubierta 2 · estribor",
+    "triangle_pairs": 13,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 3.7634209720233973,
+    "intersection_bounds_mm": [
+      [
+        -76.4000015258789,
+        61.351722717285156,
+        102.91226959228516
+      ],
+      [
+        -72.4000015258789,
+        64.75074768066406,
+        103.4000015258789
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C07",
+    "b": "Cubierta 2 · babor",
+    "triangle_pairs": 9,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.006223349249921739,
+    "intersection_bounds_mm": [
+      [
+        0.0,
+        -73.04548645019531,
+        86.28204345703125
+      ],
+      [
+        2.0,
+        -71.95257568359375,
+        86.30000305175781
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C07",
+    "b": "Cubierta 2 · estribor",
+    "triangle_pairs": 10,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.006223349249921739,
+    "intersection_bounds_mm": [
+      [
+        0.0,
+        71.95257568359375,
+        86.28204345703125
+      ],
+      [
+        2.0,
+        73.04548645019531,
+        86.30000305175781
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C10",
+    "b": "Cubierta 3 · babor",
+    "triangle_pairs": 11,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 1.1852665936538784,
+    "intersection_bounds_mm": [
+      [
+        109.5999984741211,
+        -59.166351318359375,
+        92.8028335571289
+      ],
+      [
+        113.5999984741211,
+        -55.63967514038086,
+        93.0
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C10",
+    "b": "Cubierta 3 · estribor",
+    "triangle_pairs": 11,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 1.1852665936538818,
+    "intersection_bounds_mm": [
+      [
+        109.5999984741211,
+        55.63967514038086,
+        92.8028335571289
+      ],
+      [
+        113.5999984741211,
+        59.166351318359375,
+        93.0
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C12",
+    "b": "Cubierta 3 · babor",
+    "triangle_pairs": 23,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.18640651840021163,
+    "intersection_bounds_mm": [
+      [
+        184.0,
+        -35.2119026184082,
+        96.61795806884766
+      ],
+      [
+        188.0,
+        -31.198726654052734,
+        96.69999694824219
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C12",
+    "b": "Cubierta 3 · estribor",
+    "triangle_pairs": 22,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.18640711667157817,
+    "intersection_bounds_mm": [
+      [
+        184.0,
+        31.198726654052734,
+        96.61795806884766
+      ],
+      [
+        188.0,
+        35.2119026184082,
+        96.69999694824219
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C13",
+    "b": "Cubierta 3 · babor",
+    "triangle_pairs": 10,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.26243452017791985,
+    "intersection_bounds_mm": [
+      [
+        221.1999969482422,
+        -34.736114501953125,
+        96.57572174072266
+      ],
+      [
+        225.1999969482422,
+        -33.12286376953125,
+        96.69999694824219
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C13",
+    "b": "Cubierta 3 · estribor",
+    "triangle_pairs": 9,
+    "step_a": "0b · Cuadernas",
+    "step_b": "2 · Cubiertas",
+    "intersection_volume_mm3": 0.2624345201779204,
+    "intersection_bounds_mm": [
+      [
+        221.1999969482422,
+        33.12286376953125,
+        96.57572174072266
+      ],
+      [
+        225.1999969482422,
+        34.736114501953125,
+        96.69999694824219
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cuaderna C13",
+    "b": "Falsa quilla · 4 mm",
+    "triangle_pairs": 6,
+    "step_a": "0b · Cuadernas",
+    "step_b": "0a · Falsa quilla",
+    "intersection_volume_mm3": 2.8947401655605063,
+    "intersection_bounds_mm": [
+      [
+        223.41912841796875,
+        -2.0,
+        20.701135635375977
+      ],
+      [
+        225.1999969482422,
+        2.0,
+        21.51386833190918
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cubierta 1 · babor",
+    "b": "Escalera del alcázar",
+    "triangle_pairs": 16,
+    "step_a": "2 · Cubiertas",
+    "step_b": "3 · Equipo de cubierta",
+    "intersection_volume_mm3": 0.010389568262855123,
+    "intersection_bounds_mm": [
+      [
+        -113.93980407714844,
+        -3.5353798866271973,
+        108.18588256835938
+      ],
+      [
+        -113.37422180175781,
+        -3.2646210193634033,
+        108.4698486328125
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cubierta 1 · estribor",
+    "b": "Escalera del alcázar",
+    "triangle_pairs": 16,
+    "step_a": "2 · Cubiertas",
+    "step_b": "3 · Equipo de cubierta",
+    "intersection_volume_mm3": 0.010389566825576457,
+    "intersection_bounds_mm": [
+      [
+        -113.93980407714844,
+        3.264620065689087,
+        108.18588256835938
+      ],
+      [
+        -113.37422180175781,
+        3.535378932952881,
+        108.4698486328125
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cubierta 2 · babor",
+    "b": "Enjaretado de proa",
+    "triangle_pairs": 50,
+    "step_a": "2 · Cubiertas",
+    "step_b": "3 · Equipo de cubierta",
+    "intersection_volume_mm3": 0.683625661636975,
+    "intersection_bounds_mm": [
+      [
+        61.70418167114258,
+        -10.359999656677246,
+        88.30000305175781
+      ],
+      [
+        69.5,
+        -3.240000009536743,
+        88.7244644165039
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cubierta 2 · estribor",
+    "b": "Enjaretado de proa",
+    "triangle_pairs": 50,
+    "step_a": "2 · Cubiertas",
+    "step_b": "3 · Equipo de cubierta",
+    "intersection_volume_mm3": 0.6836256616369756,
+    "intersection_bounds_mm": [
+      [
+        61.70418167114258,
+        3.240000009536743,
+        88.30000305175781
+      ],
+      [
+        69.5,
+        10.359999656677246,
+        88.7244644165039
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cubierta 3 · babor",
+    "b": "Trinquete · tramo inferior",
+    "triangle_pairs": 26,
+    "step_a": "2 · Cubiertas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.046197157813177014,
+    "intersection_bounds_mm": [
+      [
+        143.399658203125,
+        -3.5349838733673096,
+        96.19999694824219
+      ],
+      [
+        146.65118408203125,
+        -3.260162353515625,
+        96.30199432373047
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Cubierta 3 · estribor",
+    "b": "Trinquete · tramo inferior",
+    "triangle_pairs": 26,
+    "step_a": "2 · Cubiertas",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.04619770060111872,
+    "intersection_bounds_mm": [
+      [
+        143.399658203125,
+        3.260162353515625,
+        96.19999694824219
+      ],
+      [
+        146.65118408203125,
+        3.5349838733673096,
+        96.30199432373047
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Espejo de popa y escudo real",
+    "b": "Farol de popa 1",
+    "triangle_pairs": 26,
+    "step_a": "2c · Espejo y timón",
+    "step_b": "6 · Coronamiento y banderas",
+    "intersection_volume_mm3": 7.99999897620997,
+    "intersection_bounds_mm": [
+      [
+        -255.0,
+        -39.0,
+        158.0
+      ],
+      [
+        -253.0,
+        -37.0,
+        162.8333282470703
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Espejo de popa y escudo real",
+    "b": "Farol de popa 2",
+    "triangle_pairs": 24,
+    "step_a": "2c · Espejo y timón",
+    "step_b": "6 · Coronamiento y banderas",
+    "intersection_volume_mm3": 21.00002925247092,
+    "intersection_bounds_mm": [
+      [
+        -255.0,
+        -1.0,
+        158.0
+      ],
+      [
+        -253.0,
+        1.0,
+        165.0
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Espejo de popa y escudo real",
+    "b": "Farol de popa 3",
+    "triangle_pairs": 24,
+    "step_a": "2c · Espejo y timón",
+    "step_b": "6 · Coronamiento y banderas",
+    "intersection_volume_mm3": 8.00000628289781,
+    "intersection_bounds_mm": [
+      [
+        -255.0,
+        37.0,
+        158.0
+      ],
+      [
+        -253.0,
+        39.0,
+        162.8333282470703
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Espejo de popa y escudo real",
+    "b": "Timón y guardatimones",
+    "triangle_pairs": 18,
+    "step_a": "2c · Espejo y timón",
+    "step_b": "2c · Espejo y timón",
+    "intersection_volume_mm3": 17.759893799297668,
+    "intersection_bounds_mm": [
+      [
+        -260.1499938964844,
+        -9.321680068969727,
+        82.90628814697266
+      ],
+      [
+        -259.0,
+        9.321680068969727,
+        84.0
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Estays principales",
+    "b": "Mesana · tramo inferior",
+    "triangle_pairs": 37,
+    "step_a": "4c · Estays",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.22437125677481143,
+    "intersection_bounds_mm": [
+      [
+        -153.6176300048828,
+        -0.3400000035762787,
+        344.9143981933594
+      ],
+      [
+        -153.05572509765625,
+        0.3400000035762787,
+        346.3195495605469
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Estays principales",
+    "b": "Palo mayor · tramo superior",
+    "triangle_pairs": 78,
+    "step_a": "4c · Estays",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 0.9259824373035866,
+    "intersection_bounds_mm": [
+      [
+        -0.7730259299278259,
+        -0.3799999952316284,
+        486.85382080078125
+      ],
+      [
+        0.787722647190094,
+        0.3799999952316284,
+        492.28509521484375
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Estays principales",
+    "b": "Trinquete · tramo superior",
+    "triangle_pairs": 92,
+    "step_a": "4c · Estays",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 1.735046542005276,
+    "intersection_bounds_mm": [
+      [
+        143.95985412597656,
+        -0.4000000059604645,
+        366.4952392578125
+      ],
+      [
+        146.04808044433594,
+        0.4000000059604645,
+        430.6919860839844
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Palo mayor · tramo inferior",
+    "b": "Palo mayor · tramo superior",
+    "triangle_pairs": 282,
+    "step_a": "4 · Arboladura",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 11.983527654249826,
+    "intersection_bounds_mm": [
+      [
+        -15.949999809265137,
+        -66.85218048095703,
+        94.59889221191406
+      ],
+      [
+        -12.050000190734863,
+        66.85218048095703,
+        104.65054321289062
+      ]
+    ],
+    "volume_status": "measured"
+  },
+  {
+    "a": "Peana · mitad 1",
+    "b": "Peana · mitad 2",
+    "triangle_pairs": 56,
+    "step_a": "7 · Peana",
+    "step_b": "7 · Peana",
+    "intersection_volume_mm3": 0.0,
+    "intersection_bounds_mm": null,
+    "volume_status": "measured"
+  },
+  {
+    "a": "Trinquete · tramo inferior",
+    "b": "Trinquete · tramo superior",
+    "triangle_pairs": 352,
+    "step_a": "4 · Arboladura",
+    "step_b": "4 · Arboladura",
+    "intersection_volume_mm3": 14.195204527069714,
+    "intersection_bounds_mm": [
+      [
+        129.0500030517578,
+        -53.267486572265625,
+        101.29888916015625
+      ],
+      [
+        146.5,
+        53.267486572265625,
+        278.89813232421875
+      ]
+    ],
+    "volume_status": "measured"
+  }
+]

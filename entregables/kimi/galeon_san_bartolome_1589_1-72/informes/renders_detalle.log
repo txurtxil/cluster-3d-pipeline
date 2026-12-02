@@ -1,0 +1,10 @@
+00:00.399  blend            | Read blend: "/mnt/agents/output/modelo/Galeón San Bartolomé 1589 · fuente.blend"
+/mnt/agents/output/fuentes/renders_detalle.py:17: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=bpy.data.worlds.new('Estudio de detalles'); world.use_nodes=True
+00:31.472  render           | Saved: '/mnt/agents/output/modelo/renders/04 · ancla y trincas de estribor.png'
+00:45.758  render           | Saved: '/mnt/agents/output/modelo/renders/05 · espejo guardatimones y galería.png'
+00:59.548  render           | Saved: '/mnt/agents/output/modelo/renders/06 · tajamar beque y bauprés.png'
+01:23.420  render           | Saved: '/mnt/agents/output/modelo/renders/07 · bote y cunas sobre el arrufo.png'
+01:36.415  render           | Saved: '/mnt/agents/output/modelo/renders/08 · forro lateral de estribor.png'
+01:54.899  render           | Saved: '/mnt/agents/output/modelo/renders/09 · tracas cintas y portas.png'
+Primeros planos generados.

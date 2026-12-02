@@ -1,5 +1,5 @@
 {
-  "fecha_respaldo": "2026-11-29",
+  "fecha_respaldo": "2026-12-02",
   "destino": "txurtxil/cluster-3d-pipeline",
   "rama": "master",
   "proyectos": [
@@ -12,6 +12,11 @@
       "directorio": "entregables/kimi/ermita_santa_catalina_mundaka_a1mini",
       "nombre": "Ermita Santa Catalina Mundaka - A1 mini",
       "web_version": "ddef0c5"
+    },
+    {
+      "directorio": "entregables/kimi/galeon_san_bartolome_1589_1-72",
+      "nombre": "Galeón San Bartolomé (1589) - escala 1:72",
+      "web_version": "a2da456"
     }
   ],
   "excluidos": [

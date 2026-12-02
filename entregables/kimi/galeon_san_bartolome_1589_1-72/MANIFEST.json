@@ -1,0 +1,52 @@
+{
+  "nombre": "Galeón San Bartolomé (1589) - escala 1:72",
+  "estado": "terminado y validado digitalmente; ajuste físico no verificado",
+  "escala": "1:72",
+  "dimensiones_mm": {
+    "casco_roda_a_codaste": 504.9,
+    "eslora_total_con_baupres": 671.4963167927721,
+    "quilla_limpia": 367.20001220703125,
+    "manga_maxima_C7": 159.6,
+    "cubierta_principal_C7": 88.5,
+    "altura_total": 546.5
+  },
+  "pieza_unica": false,
+  "piezas": 96,
+  "triangulos_glb": 466548,
+  "recorridos_rigidos_aprobados": "94/94",
+  "contactos_finales_medidos": 81,
+  "laminado_gcode_e_impresion_fisica": "no ejecutados",
+  "web_version": "a2da456",
+  "web_version_id": "1a2323d0-d3c2-841a-8000-000032c1425b",
+  "archivos": {
+    "Galeón San Bartolomé 1589.glb": {
+      "bytes": 29473540,
+      "sha256": "1a1d3bd5af930f32b244e15b47dbcfd7dd3bff4948723e7b2f413c1f9f6ceaf9"
+    },
+    "Galeón San Bartolomé 1589 · escala 1-72.3mf": {
+      "bytes": 5939555,
+      "sha256": "0792e96cd56a7242344ae7574c110868c6bc7c22e67866395d1bd589fa6f9f9e"
+    },
+    "STL por piezas · Galeón San Bartolomé.zip": {
+      "bytes": 6780337,
+      "sha256": "8688626144513b8a0a03134b0cdeac8b03e2b446027f5005b97b97b7591f03a3"
+    },
+    "Galeón San Bartolomé 1589 · fuente.blend": {
+      "bytes": 17248758,
+      "sha256": "5b022a7e67cfc3745b79afbfbb83cc871ab97f6bc9d666884cfee7a8d6558a35"
+    },
+    "estructura/Estructura paramétrica · quilla y 13 cuadernas.step": {
+      "bytes": 8744304,
+      "sha256": "bc6bd5b89fa01f1db297382558d2f9e3587358fd04c741a68b47df1b8727fa00"
+    }
+  },
+  "contenido": {
+    "fuente": "fuente/ y Galeón San Bartolomé 1589 · fuente.blend",
+    "stl_individuales": "stl/ y ZIP principal",
+    "estructura": "estructura/",
+    "renders": "renders/",
+    "referencias": "referencias/",
+    "informes": "informes/",
+    "visor": "visor/ sin node_modules ni dist"
+  }
+}

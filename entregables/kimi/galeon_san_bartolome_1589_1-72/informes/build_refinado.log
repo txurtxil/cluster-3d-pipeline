@@ -1,0 +1,221 @@
+Construyendo casco de referencia…
+Casco base: 173398 caras; estanco: True True
+Sección 1 -1: 29342 caras, estanca True
+Sección 1 1: 29294 caras, estanca True
+Sección 2 -1: 30484 caras, estanca True
+Sección 2 1: 30436 caras, estanca True
+Sección 3 -1: 29482 caras, estanca True
+Sección 3 1: 29442 caras, estanca True
+Consolidando piezas…
+Piezas: 96 triángulos: 466548 estanco global: True
+Dimensiones con peana (mm): [687.146316792772, 171.495073321972, 570.5]
+Cotas críticas: {"hull_length_stern_to_stem_mm": {"expected": 504.9, "measured": 504.9, "tolerance": 0.02, "error_mm": 0.0, "status": "pass"}, "overall_length_stern_datum_to_bowsprit_mm": {"expected": 671.5, "measured": 671.4963167927721, "tolerance": 0.04, "error_mm": 0.003683207227936691, "status": "pass"}, "clean_keel_straight_mm": {"expected": 367.2, "measured": 367.20001220703125, "tolerance": 0.02, "error_mm": 1.2207031261368684e-05, "status": "pass"}, "maximum_beam_at_C7_mm": {"expected": 159.6, "measured": 159.6, "tolerance": 0.02, "error_mm": 0.0, "status": "pass"}, "main_deck_datum_C7_mm": {"expected": 88.5, "measured": 88.5, "nearest_exported_surface_error_mm": 0.0, "tolerance": 0.02, "error_mm": 0.0, "status": "pass"}, "keel_to_mainmast_truck_mm": {"expected": 546.5, "measured": 546.5, "tolerance": 0.03, "error_mm": 0.0, "status": "pass"}, "false_keel_thickness_mm": {"expected": 4.0, "measured": 4.0, "tolerance": 0.02, "error_mm": 0.0, "status": "pass"}, "frame_C7_thickness_mm": {"expected": 4.0, "measured": 4.0, "tolerance": 0.02, "error_mm": 0.0, "status": "pass"}, "station_spacing_mm": {"expected": 37.2, "measured": [37.19999999999999, 37.20000000000002, 37.2, 37.2, 37.19999999999999, 37.20000000000002, 37.20000000000002, 37.19999999999999, 37.19999999999999, 37.19999999999999, 37.200000000000045, 37.19999999999999], "tolerance": 1e-08, "error_mm": 4.263256414560601e-14, "status": "pass"}, "joint_depth_each_mm": {"expected": 6.0, "measured": 6.0, "tolerance": 1e-08, "error_mm": 0.0, "status": "pass"}}
+/mnt/agents/output/fuentes/build_galeon.py:777: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  c=rgb(h); mat=bpy.data.materials.new(key); mat.use_nodes=True
+Info: Packed 2 file(s)
+Info: Saved as "Galeón San Bartolomé 1589 · fuente.blend"
+INFO Draco is available, use library at /opt/venvs/3dmake/lib/python3.13/site-packages/bpy/lib/libbf_intern_draco_bridge.so
+ERROR MeshOptimizer is not available because library could not be found at /opt/venvs/3dmake/lib/python3.13/site-packages/bpy/lib/libbf_intern_meshopt_bridge.so
+23:20:11 | INFO: Starting glTF 2.0 export
+23:20:11 | INFO: Extracting primitive: Ancla de babor
+23:20:11 | INFO: Primitives created: 4
+23:20:11 | INFO: Extracting primitive: Ancla de estribor
+23:20:11 | INFO: Primitives created: 4
+23:20:11 | INFO: Extracting primitive: Balaustrada 1 · babor
+23:20:11 | INFO: Primitives created: 2
+23:20:11 | INFO: Extracting primitive: Balaustrada 1 · estribor
+23:20:11 | INFO: Primitives created: 2
+23:20:11 | INFO: Extracting primitive: Balaustrada 2 · babor
+23:20:11 | INFO: Primitives created: 2
+23:20:11 | INFO: Extracting primitive: Balaustrada 2 · estribor
+23:20:11 | INFO: Primitives created: 2
+23:20:11 | INFO: Extracting primitive: Balaustrada 3 · babor
+23:20:11 | INFO: Primitives created: 2
+23:20:11 | INFO: Extracting primitive: Balaustrada 3 · estribor
+23:20:11 | INFO: Primitives created: 2
+23:20:11 | INFO: Extracting primitive: Bandera de Borgoña · mayor
+23:20:11 | INFO: Primitives created: 3
+23:20:11 | INFO: Extracting primitive: Bandera de Borgoña · trinquete
+23:20:11 | INFO: Primitives created: 3
+23:20:11 | INFO: Extracting primitive: Bauprés y cebadera
+23:20:11 | INFO: Primitives created: 4
+23:20:11 | INFO: Extracting primitive: Bitas y bombas +115
+23:20:11 | INFO: Primitives created: 3
+23:20:11 | INFO: Extracting primitive: Bitas y bombas -102
+23:20:11 | INFO: Primitives created: 3
+23:20:11 | INFO: Extracting primitive: Bote auxiliar
+23:20:11 | INFO: Primitives created: 4
+23:20:11 | INFO: Extracting primitive: Cabrestante principal
+23:20:11 | INFO: Primitives created: 3
+23:20:11 | INFO: Extracting primitive: Casco 1 · babor
+23:20:12 | INFO: Primitives created: 6
+23:20:12 | INFO: Extracting primitive: Casco 1 · estribor
+23:20:12 | INFO: Primitives created: 6
+23:20:12 | INFO: Extracting primitive: Casco 2 · babor
+23:20:12 | INFO: Primitives created: 5
+23:20:12 | INFO: Extracting primitive: Casco 2 · estribor
+23:20:12 | INFO: Primitives created: 5
+23:20:12 | INFO: Extracting primitive: Casco 3 · babor
+23:20:12 | INFO: Primitives created: 5
+23:20:12 | INFO: Extracting primitive: Casco 3 · estribor
+23:20:12 | INFO: Primitives created: 5
+23:20:12 | INFO: Extracting primitive: Cañón 01
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 02
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 03
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 04
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 05
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 06
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 07
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 08
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 09
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 10
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 11
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 12
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 13
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 14
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 15
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 16
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 17
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 18
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 19
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 20
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 21
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 22
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 23
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 24
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 25
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 26
+23:20:12 | INFO: Primitives created: 4
+23:20:12 | INFO: Extracting primitive: Cañón 27 · caza de popa
+23:20:12 | INFO: Primitives created: 3
+23:20:12 | INFO: Extracting primitive: Cuaderna C01
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C02
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C03
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C04
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C05
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C06
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C07
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C08
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C09
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C10
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C11
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C12
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cuaderna C13
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Cubierta 1 · babor
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Cubierta 1 · estribor
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Cubierta 2 · babor
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Cubierta 2 · estribor
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Cubierta 3 · babor
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Cubierta 3 · estribor
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Enjaretado de popa
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Enjaretado de proa
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Enjaretado del castillo
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Escalera del alcázar
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Escalera del castillo
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Espejo de popa y escudo real
+23:20:12 | INFO: Primitives created: 7
+23:20:12 | INFO: Extracting primitive: Estays principales
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Falsa quilla · 4 mm
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Farol de popa 1
+23:20:12 | INFO: Primitives created: 3
+23:20:12 | INFO: Extracting primitive: Farol de popa 2
+23:20:12 | INFO: Primitives created: 3
+23:20:12 | INFO: Extracting primitive: Farol de popa 3
+23:20:12 | INFO: Primitives created: 3
+23:20:12 | INFO: Extracting primitive: Mesa de guarnición +0
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Mesa de guarnición +145
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Mesa de guarnición -155
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Mesana · tramo inferior
+23:20:12 | INFO: Primitives created: 7
+23:20:12 | INFO: Extracting primitive: Pabellón español · mesana
+23:20:12 | INFO: Primitives created: 3
+23:20:12 | INFO: Extracting primitive: Palo mayor · tramo inferior
+23:20:12 | INFO: Primitives created: 7
+23:20:12 | INFO: Extracting primitive: Palo mayor · tramo superior
+23:20:12 | INFO: Primitives created: 6
+23:20:12 | INFO: Extracting primitive: Pasador de crujía 1.+42
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Pasador de crujía 1.-42
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Pasador de crujía 2.+42
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Pasador de crujía 2.-42
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Pasador de crujía 3.+42
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Pasador de crujía 3.-42
+23:20:12 | INFO: Primitives created: 1
+23:20:12 | INFO: Extracting primitive: Peana · mitad 1
+23:20:12 | INFO: Primitives created: 5
+23:20:12 | INFO: Extracting primitive: Peana · mitad 2
+23:20:12 | INFO: Primitives created: 3
+23:20:12 | INFO: Extracting primitive: Timón y guardatimones
+23:20:12 | INFO: Primitives created: 2
+23:20:12 | INFO: Extracting primitive: Trinquete · tramo inferior
+23:20:12 | INFO: Primitives created: 7
+23:20:12 | INFO: Extracting primitive: Trinquete · tramo superior
+23:20:12 | INFO: Primitives created: 6
+23:20:19 | INFO: Finished glTF 2.0 export in 7.325164318084717 s
+
+/mnt/agents/output/fuentes/build_galeon.py:847: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=bpy.data.worlds.new('Estudio neutro'); world.use_nodes=True; world.node_tree.nodes['Background'].inputs[0].default_value=(.25,.25,.25,1); world.node_tree.nodes['Background'].inputs[1].default_value=.32; scene.world=world
+/mnt/agents/output/fuentes/build_galeon.py:853: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('suelo_gris'); mat.use_nodes=True; mat.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(.12,.13,.14,1); mat.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=.8; me.materials.append(mat)
+01:24.382  render           | Saved: '/mnt/agents/output/modelo/renders/01 · vista de estribor.png'
+01:34.589  render           | Saved: '/mnt/agents/output/modelo/renders/02 · espejo de popa.png'
+01:49.435  render           | Saved: '/mnt/agents/output/modelo/renders/03 · cubierta y arboladura.png'
+Modelo y exportaciones generados.

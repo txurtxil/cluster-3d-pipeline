@@ -1,0 +1,121 @@
+{
+  "interactive": {
+    "initial": {
+      "ready": true,
+      "mode": "assembled",
+      "currentStep": -1,
+      "selectedName": null,
+      "parts": 96,
+      "visibleParts": 96,
+      "steps": 14,
+      "triangles": 466550,
+      "animating": false
+    },
+    "stages": [
+      {
+        "index": 0,
+        "during": true,
+        "after": false,
+        "step": 0
+      },
+      {
+        "index": 1,
+        "during": true,
+        "after": false,
+        "step": 1
+      },
+      {
+        "index": 2,
+        "during": true,
+        "after": false,
+        "step": 2
+      },
+      {
+        "index": 3,
+        "during": true,
+        "after": false,
+        "step": 3
+      },
+      {
+        "index": 4,
+        "during": true,
+        "after": false,
+        "step": 4
+      },
+      {
+        "index": 5,
+        "during": true,
+        "after": false,
+        "step": 5
+      },
+      {
+        "index": 6,
+        "during": true,
+        "after": false,
+        "step": 6
+      },
+      {
+        "index": 7,
+        "during": true,
+        "after": false,
+        "step": 7
+      },
+      {
+        "index": 8,
+        "during": true,
+        "after": false,
+        "step": 8
+      },
+      {
+        "index": 9,
+        "during": true,
+        "after": false,
+        "step": 9
+      },
+      {
+        "index": 10,
+        "during": false,
+        "after": false,
+        "step": 10
+      },
+      {
+        "index": 11,
+        "during": true,
+        "after": false,
+        "step": 11
+      },
+      {
+        "index": 12,
+        "during": true,
+        "after": false,
+        "step": 12
+      },
+      {
+        "index": 13,
+        "during": true,
+        "after": false,
+        "step": 13
+      }
+    ],
+    "previous": 12,
+    "next": 13,
+    "performanceSwiftshader": {
+      "medianFrameMs": 516.5999999999913,
+      "approxFps": 2.1481752715732942
+    },
+    "loadSeconds": 93.8,
+    "console": [],
+    "pageErrors": [],
+    "requestFailed": []
+  },
+  "mobile": {
+    "metrics": {
+      "viewport": 375,
+      "documentWidth": 375,
+      "bodyWidth": 375,
+      "ready": true,
+      "parts": 96
+    },
+    "errors": []
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "state": {
+    "ready": true,
+    "error": null,
+    "stats": {
+      "parts": 96,
+      "meshes": 293,
+      "triangles": 466550,
+      "geometries": 294,
+      "steps": 14,
+      "rigidPaths": 94,
+      "flexibleParts": 1,
+      "mode": "capture"
+    },
+    "state": {
+      "ready": true,
+      "mode": "assembled",
+      "currentStep": -1,
+      "selectedName": null,
+      "parts": 96,
+      "visibleParts": 96,
+      "steps": 14,
+      "triangles": 466550,
+      "animating": false
+    }
+  },
+  "exploded": {
+    "ready": true,
+    "mode": "exploded",
+    "currentStep": -1,
+    "selectedName": null,
+    "parts": 96,
+    "visibleParts": 96,
+    "steps": 14,
+    "triangles": 466550,
+    "animating": false
+  },
+  "stage": {
+    "ready": true,
+    "mode": "step",
+    "currentStep": 7,
+    "selectedName": null,
+    "parts": 96,
+    "visibleParts": 96,
+    "steps": 14,
+    "triangles": 466550,
+    "animating": false
+  },
+  "selected": {
+    "ready": true,
+    "mode": "selection",
+    "currentStep": -1,
+    "selectedName": "Palo mayor · tramo inferior",
+    "parts": 96,
+    "visibleParts": 96,
+    "steps": 14,
+    "triangles": 466550,
+    "animating": false
+  },
+  "final": {
+    "ready": true,
+    "mode": "assembled",
+    "currentStep": -1,
+    "selectedName": null,
+    "parts": 96,
+    "visibleParts": 96,
+    "steps": 14,
+    "triangles": 466550,
+    "animating": false
+  },
+  "searchOptions": [
+    "Palo mayor · tramo inferior — 4 · Arboladura",
+    "Palo mayor · tramo superior — 4 · Arboladura"
+  ],
+  "downloads": [
+    {
+      "url": "http://127.0.0.1:4174/downloads/Galeon_San_Bartolome_1589_1-72.3mf",
+      "status": 200,
+      "bytes": "5939555"
+    },
+    {
+      "url": "http://127.0.0.1:4174/downloads/Galeon_San_Bartolome_1589_STL.zip",
+      "status": 200,
+      "bytes": "6780337"
+    },
+    {
+      "url": "http://127.0.0.1:4174/downloads/Galeon_San_Bartolome_1589.glb",
+      "status": 200,
+      "bytes": "29473540"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "./renders/estribor.png",
+      "width": 1100,
+      "height": 850
+    },
+    {
+      "src": "./renders/popa.png",
+      "width": 1100,
+      "height": 850
+    },
+    {
+      "src": "./renders/cubierta.png",
+      "width": 1100,
+      "height": 850
+    },
+    {
+      "src": "./renders/forro.png",
+      "width": 1600,
+      "height": 760
+    },
+    {
+      "src": "./renders/tracas.png",
+      "width": 1400,
+      "height": 900
+    },
+    {
+      "src": "./renders/estructura.png",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "src": "./renders/encajes.png",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "src": "./renders/ancla.png",
+      "width": 1100,
+      "height": 850
+    },
+    {
+      "src": "./renders/espejo-detalle.png",
+      "width": 1100,
+      "height": 850
+    },
+    {
+      "src": "./renders/tajamar.png",
+      "width": 1100,
+      "height": 850
+    },
+    {
+      "src": "./renders/bote.png",
+      "width": 1100,
+      "height": 850
+    }
+  ],
+  "responsive": [
+    {
+      "width": 375,
+      "documentWidth": 375,
+      "smallControls": 0
+    },
+    {
+      "width": 768,
+      "documentWidth": 768,
+      "smallControls": 0
+    },
+    {
+      "width": 1024,
+      "documentWidth": 1024,
+      "smallControls": 0
+    },
+    {
+      "width": 1440,
+      "documentWidth": 1440,
+      "smallControls": 0
+    }
+  ],
+  "metrics": {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 6854,
+    "resources": 20,
+    "transfer": 41940373,
+    "loadSeconds": 8.72
+  },
+  "console": [],
+  "pageErrors": [],
+  "requestFailed": []
+}

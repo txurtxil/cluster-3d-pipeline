@@ -1,0 +1,111 @@
+{
+  "scale": "1:72",
+  "parts": 96,
+  "triangles": 466548,
+  "bounds_including_stand_mm": [
+    [
+      -268.1,
+      -85.747536660986,
+      -24.0
+    ],
+    [
+      419.0463167927721,
+      85.747536660986,
+      546.5
+    ]
+  ],
+  "dimension_checks": {
+    "hull_length_stern_to_stem_mm": {
+      "expected": 504.9,
+      "measured": 504.9,
+      "tolerance": 0.02,
+      "error_mm": 0.0,
+      "status": "pass"
+    },
+    "overall_length_stern_datum_to_bowsprit_mm": {
+      "expected": 671.5,
+      "measured": 671.4963167927721,
+      "tolerance": 0.04,
+      "error_mm": 0.003683207227936691,
+      "status": "pass"
+    },
+    "clean_keel_straight_mm": {
+      "expected": 367.2,
+      "measured": 367.20001220703125,
+      "tolerance": 0.02,
+      "error_mm": 1.2207031261368684e-05,
+      "status": "pass"
+    },
+    "maximum_beam_at_C7_mm": {
+      "expected": 159.6,
+      "measured": 159.6,
+      "tolerance": 0.02,
+      "error_mm": 0.0,
+      "status": "pass"
+    },
+    "main_deck_datum_C7_mm": {
+      "expected": 88.5,
+      "measured": 88.5,
+      "nearest_exported_surface_error_mm": 0.0,
+      "tolerance": 0.02,
+      "error_mm": 0.0,
+      "status": "pass"
+    },
+    "keel_to_mainmast_truck_mm": {
+      "expected": 546.5,
+      "measured": 546.5,
+      "tolerance": 0.03,
+      "error_mm": 0.0,
+      "status": "pass"
+    },
+    "false_keel_thickness_mm": {
+      "expected": 4.0,
+      "measured": 4.0,
+      "tolerance": 0.02,
+      "error_mm": 0.0,
+      "status": "pass"
+    },
+    "frame_C7_thickness_mm": {
+      "expected": 4.0,
+      "measured": 4.0,
+      "tolerance": 0.02,
+      "error_mm": 0.0,
+      "status": "pass"
+    },
+    "station_spacing_mm": {
+      "expected": 37.2,
+      "measured": [
+        37.19999999999999,
+        37.20000000000002,
+        37.2,
+        37.2,
+        37.19999999999999,
+        37.20000000000002,
+        37.20000000000002,
+        37.19999999999999,
+        37.19999999999999,
+        37.19999999999999,
+        37.200000000000045,
+        37.19999999999999
+      ],
+      "tolerance": 1e-08,
+      "error_mm": 4.263256414560601e-14,
+      "status": "pass"
+    },
+    "joint_depth_each_mm": {
+      "expected": 6.0,
+      "measured": 6.0,
+      "tolerance": 1e-08,
+      "error_mm": 0.0,
+      "status": "pass"
+    }
+  },
+  "minimum_design_features_mm": {
+    "rigging_diameter": 0.48,
+    "rail_baluster_diameter": 1.44,
+    "flag_thickness": 0.48,
+    "fit_diametral_clearance": 0.25
+  },
+  "physical_print_test": "unverified",
+  "slicer_and_gcode": "not_executed"
+}

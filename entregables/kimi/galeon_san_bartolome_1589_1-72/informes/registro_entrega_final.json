@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-01",
+  "requirements_and_reference_fidelity": {
+    "status": "pass_with_declared_interpretation",
+    "objects": "Conjunto completo, estructura, anclas, espejo, tajamar/beque/bauprés y bote",
+    "expected": "Conservar silueta, proporciones, disposición de partes, aberturas, conexiones y detalles definitorios de las referencias y cotas suministradas.",
+    "evidence": [
+      "modelo/referencias/plano_portada.png",
+      "modelo/referencias/vistas_portada.png",
+      "modelo/renders/01 · vista de estribor.png",
+      "modelo/renders/02 · espejo de popa.png",
+      "modelo/renders/03 · cubierta y arboladura.png",
+      "modelo/renders/04 · ancla y trincas de estribor.png",
+      "modelo/renders/05 · espejo guardatimones y galería.png",
+      "modelo/renders/09 · tracas cintas y portas.png",
+      "modelo/renders/08 · forro lateral de estribor.png",
+      "modelo/renders/06 · tajamar beque y bauprés.png",
+      "modelo/renders/07 · bote y cunas sobre el arrufo.png",
+      "modelo/estructura/01 · estructura completa.png",
+      "modelo/estructura/02 · encajes y cuaderna maestra.png"
+    ],
+    "result": "Se reabrieron las referencias y se compararon con once vistas finales: forro de nogal/peral con tablazón geométrico, tres cintas oscuras sobre el arrufo medio, portas abiertas, arrufo de popa, castillo retrasado, alcázar escalonado, casco redondo, espejo plano, galería perforada, tres palos, bauprés y batería de 27 cañones. Se revisaron también tajamar/beque, anclas y trincas, escudo cuartelado con corona y leones, bote y estructura. El nombre SAN BARTOLOMÉ se lee en orientación correcta. Los detalles no acotados son una reconstrucción interpretativa coherente, no una certificación arqueológica."
+  },
+  "expected_connections": {
+    "status": "pass_geometry_level",
+    "items": [
+      {
+        "parts": "Falsa quilla ↔ C1–C13",
+        "expected": "13 encajes complementarios de 12 mm, 6 mm por pieza, sin uniones flotantes.",
+        "evidence": "estructura/informes/validacion_estructura.json: 13 sondas aprobadas; validacion_final.json: recorridos C1–C13.",
+        "status": "pass"
+      },
+      {
+        "parts": "Cuadernas ↔ casco",
+        "expected": "Alojamientos reales sin penetración del forro en las cuadernas.",
+        "evidence": "Alojamientos expandidos y recorte en build_galeon.py; interferencias_volumen.json no contiene pares cuaderna/casco.",
+        "status": "pass"
+      },
+      {
+        "parts": "Cuadernas ↔ cubiertas; falsa quilla ↔ C1/C13",
+        "expected": "Apoyos y encajes previstos, no ausencia total de contacto.",
+        "evidence": "interferencias_volumen.json: 16 contactos cuaderna/cubierta y 2 falsa quilla/cuaderna, todos con volumen medido.",
+        "status": "pass"
+      },
+      {
+        "parts": "Anclas ↔ casco/trinquete; palos ↔ casco/cubiertas; bauprés ↔ cubierta/estays",
+        "expected": "Trincas, arraigadas y asientos conectados.",
+        "evidence": "Primer plano de anclas; validacion_final.json e interferencias_volumen.json.",
+        "status": "pass"
+      },
+      {
+        "parts": "Bote ↔ cunas/cubierta",
+        "expected": "Apoyo sobre el arrufo sin atravesar la cubierta.",
+        "evidence": "07 · bote y cunas sobre el arrufo.png; no hay par bote/cubierta en interferencias_volumen.json.",
+        "status": "pass"
+      }
+    ],
+    "result": "Las balaustradas, timón, faroles, peana, jarcia y accesorios conservan interfaces de apoyo o unión. Los 81 pares de contacto superficial tienen volumen de intersección medido; no se afirma ausencia total de contactos ni se ocultan uniones fusionando piezas."
+  },
+  "geometry_and_assembly": {
+    "status": "pass_with_one_manual_flexible_placement",
+    "critical_dimensions": "10/10 comprobaciones aprobadas en resumen_modelo.json: 504,9 mm de casco; 671,4963168 mm con bauprés; quilla 367,2000122 mm; manga C7 159,6 mm; cubierta C7 88,5 mm; altura 546,5 mm; espesores 4 mm; estaciones 37,2 mm; ranuras 6 mm por pieza.",
+    "stl": "96/96 reabiertos: finitos, estancos, is_volume, volumen positivo y dimensiones coherentes.",
+    "assembly_paths": "94/94 recorridos rígidos aprobados en t=0, 0,25, 0,5, 0,75 y 1, con piezas previamente instaladas presentes.",
+    "manual_case": "Estays principales: colocación manual flexible; no se incluyen entre los 94 recorridos rígidos ni se animan como inserción rígida en el visor.",
+    "final_contacts": "81/81 pares con medición de volumen; 0 mediciones no verificadas. Clasificados por interfaz en interferencias_volumen.json.",
+    "physical_fit": "unverified: la holgura real después de exposición, lavado y curado requiere una prueba de resina."
+  },
+  "export_integrity": {
+    "status": "pass",
+    "stl": "96 STL binarios en milímetros, centrados individualmente y apoyados en Z=0; índice incluido.",
+    "3mf": "Un único conjunto monocromo completo: 96 objetos y 96 build items; unidad millimeter; ZIP/XML y referencias válidos; 96 piezas reabiertas estancas y de volumen positivo; bounds coincidentes; sin disposición en placa.",
+    "glb": "GLB 2.0 autocontenido: 96 nodos de malla lógicos, 96 mallas, 293 primitivas de material, 16 materiales, 10 texturas internas de 1024×1024 y UV en todas las primitivas; 466548 triángulos; metros, Y arriba y estribor +Z; bounds coincidentes con la fuente.",
+    "viewer_load": "El GLB final se cargó también con Three.js GLTFLoader; 96 piezas lógicas seleccionables, no 293 piezas independientes.",
+    "files": {
+      "glb_bytes": 29473540,
+      "glb_sha256": "1a1d3bd5af930f32b244e15b47dbcfd7dd3bff4948723e7b2f413c1f9f6ceaf9",
+      "3mf_bytes": 5939555,
+      "3mf_sha256": "0792e96cd56a7242344ae7574c110868c6bc7c22e67866395d1bd589fa6f9f9e",
+      "stl_zip_bytes": 6780337,
+      "stl_zip_sha256": "8688626144513b8a0a03134b0cdeac8b03e2b446027f5005b97b97b7591f03a3"
+    }
+  },
+  "preview": {
+    "status": "pass",
+    "evidence": [
+      "validacion_visor.json",
+      "validacion_interaccion_visor.json",
+      "visor_escritorio.png",
+      "visor_estructura.png",
+      "visor_movil_modelo_final.png",
+      "galeria_movil.png"
+    ],
+    "result": "Página compilada y abierta con el GLB final: montado, despiezado, selección/búsqueda, 14 etapas, vista aislada de 20 piezas estructurales, anterior/siguiente, reproducción rígida, estays manuales, galería y descargas comprobados.",
+    "responsive": "375, 768, 1024 y 1440 px sin desplazamiento horizontal; 0 controles por debajo de 44 px; 11 imágenes cargadas sin fallos.",
+    "runtime": "0 errores de consola, 0 errores de página y 0 solicitudes fallidas en la comprobación final.",
+    "performance": "20 solicitudes y 41940373 bytes transferidos al cargar modelo y galería completa. Chromium/SwiftShader midió aproximadamente 2,148 fps y una mediana de 516,6 ms por cuadro; es una prueba por software, no una cifra representativa de una GPU de usuario.",
+    "web_version": {
+      "short": "a2da456",
+      "appVersionId": "1a2323d0-d3c2-841a-8000-000032c1425b",
+      "bigVersion": 3,
+      "title": "Galeón San Bartolomé · forro de alta fidelidad y montaje 1:72"
+    }
+  },
+  "physical_print_and_slicer": {
+    "status": "unverified",
+    "result": "No se ha ejecutado laminador, G-code ni impresión física; no se afirma compatibilidad garantizada. Exposición, soportes, resistencia de jarcia, curado y ajuste real requieren prueba con la impresora y resina elegidas. Se recomienda probar un tramo de falsa quilla con C7, un pasador y una muestra de jarcia."
+  },
+  "delivery": {
+    "status": "pass",
+    "entries_ordered": [
+      "GLB coloreado del conjunto montado",
+      "3MF monocromo blanco del conjunto completo",
+      "Galeón San Bartolomé · forro de alta fidelidad y montaje 1:72 (tarjeta web interactiva)"
+    ],
+    "assembly_scope": "GLB y 3MF contienen las 96 piezas en posición montada y sin disposición en placas. En el laminador, el 3MF debe separarse en objetos para orientar y distribuir las piezas.",
+    "auxiliary_files": "STL individuales, fuente editable, scripts paramétricos, STEP estructural, informes y vistas permanecen en el directorio de salida."
+  }
+}

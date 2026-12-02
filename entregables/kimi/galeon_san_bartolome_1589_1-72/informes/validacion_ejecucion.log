@@ -1,0 +1,13 @@
+{
+  "stl_pass": 96,
+  "stl_total": 96,
+  "3mf_status": "pass",
+  "glb_status": "pass",
+  "assembly_paths_pass": 94,
+  "assembly_paths_total": 94,
+  "final_overlap_pairs": 83,
+  "physical_print_test": "unverified",
+  "slicer_and_gcode": "not_executed"
+}
+Recorridos a revisar: []
+Pares con contacto/solape superficial final: 83

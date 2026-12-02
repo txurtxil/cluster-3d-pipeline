@@ -1,0 +1,23 @@
+Construyendo falsa quilla y 13 cuadernas…
+/opt/venvs/3dmake/lib/python3.13/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+Contención Cuaderna C01 CAD 0.0 malla 0.0
+Contención Cuaderna C02 CAD 0.0 malla 0.0
+Contención Cuaderna C03 CAD 0.0 malla 0.0
+Contención Cuaderna C04 CAD 0.0 malla 0.0
+Contención Cuaderna C05 CAD 0.0 malla 0.0
+Contención Cuaderna C06 CAD 0.0 malla 0.0
+Contención Cuaderna C07 CAD 0.0 malla 0.0
+Contención Cuaderna C08 CAD 0.0 malla 0.0
+Contención Cuaderna C09 CAD 0.0 malla 0.0
+Contención Cuaderna C10 CAD 0.0 malla 0.0
+Contención Cuaderna C11 CAD 0.0 malla 0.0
+Contención Cuaderna C12 CAD 0.0 malla 0.0
+Contención Cuaderna C13 CAD 0.0 malla 0.0
+{
+  "parts": 14,
+  "step_solids": 14,
+  "glb_nodes": 14,
+  "stl_watertight": 14,
+  "joint_checks": 13
+}
