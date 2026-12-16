@@ -4,6 +4,16 @@ Modelo 3D imprimible generado por Muse (Txiwi) el 2026-12-16, en Blender 4.5.3
 con script paramétrico (`modelo_blender_v3.py`) y unión a sólido único con
 manifold3d (`unir_stl_v3.py`).
 
+![Frontal tres cuartos](renders/01-frontal-tres-cuartos.png)
+
+| Frontal | Lateral | Trasera |
+|---|---|---|
+| <img src="renders/02-frontal.png" width="280"> | <img src="renders/03-lateral.png" width="280"> | <img src="renders/04-trasera.png" width="280"> |
+
+| Detalle de fachada |
+|---|
+| <img src="renders/05-detalle-fachada.png" width="420"> |
+
 ## Proporciones reales (LiDAR GeoEuskadi 2017)
 
 - Nave: 18,2 m de cubierta; tejado 13,5 m de ancho
