@@ -1,0 +1,24 @@
+1) Piezas de detalle (conservar vs. descartar)
+Conservar:
+- Estrella del óculo: tracería fina que el núcleo LiDAR no resuelve.
+- Teja curva individual: textura real de los faldones a tres aguas sobre la cubierta v5.
+- Canalones: perfil hueco/colgado ausente en la envolvente maciza.
+- Campana: pieza exenta dentro del vano de la espadaña.
+- Cruz de remate: mantener como pieza saliente (nota fiel: la original es de piedra, no de forja; conviene darle sección robusta).
+- Dovelas con relieve (≥0,3 mm): solo las que sobresalen del paramento en la rosca del arco apuntado.
+- Mampostería destacada: únicamente las piedras de las 591 que vuelen ≥0,3–0,5 mm fuera del muro LiDAR.
+Descartar (duplican el núcleo v5):
+- Sillares estructurales y esquineros que reproduzcan el volumen exacto de esquinas, contrafuertes o espadaña ya cerrados en v5.
+- Dovelas enrasadas o interiores que compartan plano con la jamba o el arco del núcleo.
+- Piedras de mampostería coplanares, enterradas o hacia el interior: solo añaden ruido y fallos booleanos.
+
+2) Riesgos de unión booleana y cómo evitarlos
+- Caras coplanares (Z-fighting / fallos CSG): incrustar cada pieza aditiva 0,2–0,4 mm dentro del núcleo v5 para forzar solape positivo.
+- Mallas abiertas o normales invertidas (tejas, canalones, forja): cerrar con *Solidify*, recalcular normales hacia fuera y validar 0 aristas *non-manifold* antes de unir.
+- Saturación del kernel (OCCT/FreeCAD colapsa con cientos de piedras/tejas): exportar v5 a malla limpia (STL/3MF) y unir por lotes (cubierta, fachada, remates) con solver **Manifold** (Blender / `manifold3d`), nunca en una sola operación ni reconvirtiendo a BREP.
+- Geometría astillada o sub-milimétrica: aplicar escala/rotación, hacer *merge by distance* (~0,01 mm) y garantizar espesor mínimo ≥0,8 mm en estrella, cruz y canalones.
+- Campana flotante o pegada por error: exportarla como sólido aparte o unirla con un yugo/vástago de ≥1 mm en la clave de la espadaña si va en pieza única.
+- Deriva de coordenadas: confirmar caja envolvente (174×110×95,2 mm) y 3 puntos LiDAR de control antes de fusionar.
+
+3) Mejora estrella fiel a la ermita real
+- Añadir la **escalinata frontal de piedra** que sube al arco apuntado integrada en un zócalo mínimo con el **arranque del pretil/muralla del fortín defensivo del s. XVIII**. Ancla el edificio a su promontorio sin apenas crecer en huella y es el rasgo que identifica al instante a Santa Catalina de Mundaka frente a cualquier ermita genérica.
